@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:43:26.470Z",
+ "updated": "2026-11-29T14:05:36.816Z",
  "ratesDate": "2026-11-27",
  "sources": [
   {
@@ -19,6 +19,102 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e510/",
+   "title": "Full-service flights from Budapest to Seoul, South Korea for €510",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e510/",
+   "source": "Fly4Free",
+   "time": "2026-11-29T14:00:53.000Z",
+   "priceEur": 510,
+   "priceOrig": "510 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p435-2/",
+   "title": "Last minute direct flights from the UK to Cancun, Mexico from £435",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p435-2/",
+   "source": "Fly4Free",
+   "time": "2026-11-29T13:00:08.000Z",
+   "priceEur": 521,
+   "priceOrig": "435 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-male-e57/",
+   "title": "PEAK SEASON B&B stay at well-rated 4* hotel in the Maldives for €57/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-male-e57/",
+   "source": "Fly4Free",
+   "time": "2026-11-29T12:00:56.000Z",
+   "priceEur": 57,
+   "priceOrig": "57 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-abu-dhabi-and-sri-lanka-e536/",
+   "title": "PEAK SEASON 2-in-1 flights from Bucharest to Abu Dhabi & Sri Lanka for €536",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-abu-dhabi-and-sri-lanka-e536/",
+   "source": "Fly4Free",
+   "time": "2026-11-29T11:00:15.000Z",
+   "priceEur": 536,
+   "priceOrig": "536 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-kuala-lumpur-e469/",
+   "title": "Cheap full-service flights from Vienna to Kuala Lumpur, Malaysia for €469",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-kuala-lumpur-e469/",
+   "source": "Fly4Free",
+   "time": "2026-11-29T10:00:56.000Z",
+   "priceEur": 469,
+   "priceOrig": "469 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/volotea-sale-across-spain/",
+   "title": "IT’S BACK Volotea sale with flights across Spain from only €1 one-way",
+   "link": "https://www.fly4free.com/flight-deals/europe/volotea-sale-across-spain/",
+   "source": "Fly4Free",
+   "time": "2026-11-29T09:12:15.000Z",
+   "priceEur": 1,
+   "priceOrig": "1 EUR",
+   "error": false,
+   "oneway": true,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-cancun-e533/",
+   "title": "HIGH SEASON Direct flights from Dublin to Cancun, Mexico for €533",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-cancun-e533/",
+   "source": "Fly4Free",
+   "time": "2026-11-29T09:00:59.000Z",
+   "priceEur": 533,
+   "priceOrig": "533 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-cape-verde-e315/",
+   "title": "Full-service direct flights from Poland to Cape Verde from €315",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-cape-verde-e315/",
+   "source": "Fly4Free",
+   "time": "2026-11-29T08:00:27.000Z",
+   "priceEur": 315,
+   "priceOrig": "315 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-new-york-e90-3/",
    "title": "Well-rated 4 Eurostars Wall Street in Manhattan, New York for €90/double",
@@ -3519,102 +3615,6 @@
    "time": "2026-11-19T17:23:45.000Z",
    "priceEur": 842,
    "priceOrig": "925 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/19/korean-air-new-york-phnom-penh-cambodia-851-roundtrip-including-all-taxes/",
-   "title": "Korean Air: New York – Phnom Penh, Cambodia. $851. Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/19/korean-air-new-york-phnom-penh-cambodia-851-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-19T17:13:59.000Z",
-   "priceEur": 774,
-   "priceOrig": "851 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/19/united-boston-honolulu-hawaii-and-vice-versa-356-basic-economy-526-regular-economy-roundtrip-including-all-taxes/",
-   "title": "United: Boston - Honolulu, Hawaii (and vice versa). $356 (Basic Economy) / $526 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/19/united-boston-honolulu-hawaii-and-vice-versa-356-basic-economy-526-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-19T17:03:30.000Z",
-   "priceEur": 324,
-   "priceOrig": "356 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/pullman-hotel-brussels/",
-   "title": "Experience premium stay in Brussels 🇧🇪 Stylish 4-star Pullman hotel from €109/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/pullman-hotel-brussels/",
-   "source": "Fly4Free",
-   "time": "2026-11-19T17:00:34.000Z",
-   "priceEur": 109,
-   "priceOrig": "109 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/19/scandinavian-airlines-washington-d-c-stavanger-norway-505-basic-economy-585-regular-economy-roundtrip-including-all-taxes/",
-   "title": "Scandinavian Airlines: Washington D.C. - Stavanger, Norway. $505 (Basic Economy) / $585 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/19/scandinavian-airlines-washington-d-c-stavanger-norway-505-basic-economy-585-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-19T16:53:56.000Z",
-   "priceEur": 459,
-   "priceOrig": "505 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-bali-e447/",
-   "title": "Christmas in Bali! Full-service flights from Amsterdam from €447 return",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-bali-e447/",
-   "source": "Fly4Free",
-   "time": "2026-11-19T15:30:19.000Z",
-   "priceEur": 447,
-   "priceOrig": "447 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/romantic-trip-mumbai-maldives-from-vienna/",
-   "title": "Valentine’s Day in the Maldives! Mumbai + tropical island escape in one trip from Vienna for just €567",
-   "link": "https://www.fly4free.com/flight-deals/europe/romantic-trip-mumbai-maldives-from-vienna/",
-   "source": "Fly4Free",
-   "time": "2026-11-19T14:00:42.000Z",
-   "priceEur": 567,
-   "priceOrig": "567 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-london-edinburgh-copenhagen-to-the-faroe-islands/",
-   "title": "SUMMER 2027 in the Faroe Islands! Direct flights from Edinburgh, Paris, London & Copenhagen from €188 return",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-london-edinburgh-copenhagen-to-the-faroe-islands/",
-   "source": "Fly4Free",
-   "time": "2026-11-19T12:30:12.000Z",
-   "priceEur": 188,
-   "priceOrig": "188 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-kuala-lumpur-e81/",
-   "title": "More resort than city hotel — 5-star Kuala Lumpur stay from €81/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-kuala-lumpur-e81/",
-   "source": "Fly4Free",
-   "time": "2026-11-19T11:00:57.000Z",
-   "priceEur": 81,
-   "priceOrig": "81 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
