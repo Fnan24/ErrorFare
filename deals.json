@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:51:19.183Z",
+ "updated": "2026-12-05T14:10:59.756Z",
  "ratesDate": "2026-12-04",
  "sources": [
   {
@@ -19,6 +19,90 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hanoi-e563/",
+   "title": "Discover Vietnam 🇻🇳 Flights from Prague to Hanoi for €563",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hanoi-e563/",
+   "source": "Fly4Free",
+   "time": "2026-12-05T13:50:35.000Z",
+   "priceEur": 563,
+   "priceOrig": "563 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-kamadhoo-e67/",
+   "title": "B&B stay at 4* hotel in Kamadhoo, Maldives from €67/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-kamadhoo-e67/",
+   "source": "Fly4Free",
+   "time": "2026-12-05T12:45:27.000Z",
+   "priceEur": 67,
+   "priceOrig": "67 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e382/",
+   "title": "Unbeatable last-second fares! Full-service direct charter flights from Poland to Sri Lanka from €382",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e382/",
+   "source": "Fly4Free",
+   "time": "2026-12-05T11:40:22.000Z",
+   "priceEur": 382,
+   "priceOrig": "382 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/qatar-airways-flights-from-the-uk-to-maldives-seychelles-p557/",
+   "title": "BEST SEASON Qatar Airways flights from Manchester & London to exotic Maldives and Seychelles from £557",
+   "link": "https://www.fly4free.com/flight-deals/europe/qatar-airways-flights-from-the-uk-to-maldives-seychelles-p557/",
+   "source": "Fly4Free",
+   "time": "2026-12-05T11:00:34.000Z",
+   "priceEur": 668,
+   "priceOrig": "557 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-ningbo-e532/",
+   "title": "Full-service direct flights from Budapest to Ningbo, China for €532",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-ningbo-e532/",
+   "source": "Fly4Free",
+   "time": "2026-12-05T10:00:22.000Z",
+   "priceEur": 532,
+   "priceOrig": "532 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-sri-lanka-e547/",
+   "title": "HIGH SEASON Etihad Airways flights from several European cities to Sri Lanka from €547",
+   "link": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-sri-lanka-e547/",
+   "source": "Fly4Free",
+   "time": "2026-12-05T09:00:19.000Z",
+   "priceEur": 547,
+   "priceOrig": "547 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-boise-e456-2/",
+   "title": "Full-service flights from Frankfurt to Idaho, USA for €456",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-boise-e456-2/",
+   "source": "Fly4Free",
+   "time": "2026-12-05T08:00:54.000Z",
+   "priceEur": 456,
+   "priceOrig": "456 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-the-dominican-republic-e563/",
    "title": "HIGH SEASON Flights from Paris to the Dominican Republic for €563",
@@ -3531,90 +3615,6 @@
    "time": "2026-11-25T17:43:44.000Z",
    "priceEur": 524,
    "priceOrig": "575 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/25/scandinavian-airlines-chicago-gothenburg-sweden-401-basic-economy-501-regular-economy-roundtrip-including-all-taxes/",
-   "title": "Scandinavian Airlines: Chicago - Gothenburg, Sweden. $401 (Basic Economy) / $501 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/25/scandinavian-airlines-chicago-gothenburg-sweden-401-basic-economy-501-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-25T17:33:35.000Z",
-   "priceEur": 365,
-   "priceOrig": "401 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/25/american-miami-rome-italy-537-basic-economy-777-regular-economy-roundtrip-including-all-taxes/",
-   "title": "American: Miami - Rome, Italy. $537 (Basic Economy) / $777 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/25/american-miami-rome-italy-537-basic-economy-777-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-25T17:23:06.000Z",
-   "priceEur": 489,
-   "priceOrig": "537 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/25/american-newark-las-vegas-and-vice-versa-160-basic-economy-290-regular-economy-roundtrip-including-all-taxes/",
-   "title": "American: Newark - Las Vegas (and vice versa). $160 (Basic Economy) / $290 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/25/american-newark-las-vegas-and-vice-versa-160-basic-economy-290-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-25T17:13:17.000Z",
-   "priceEur": 146,
-   "priceOrig": "160 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/25/scandinavian-airlines-boston-stockholm-sweden-401-basic-economy-501-regular-economy-roundtrip-including-all-taxes/",
-   "title": "Scandinavian Airlines: Boston - Stockholm, Sweden. $401 (Basic Economy) / $501 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/25/scandinavian-airlines-boston-stockholm-sweden-401-basic-economy-501-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-25T17:03:42.000Z",
-   "priceEur": 365,
-   "priceOrig": "401 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e68-3/",
-   "title": "Modern and stylish 4 Provocateur by Sircle Collection in Berlin for €68/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e68-3/",
-   "source": "Fly4Free",
-   "time": "2026-11-25T17:00:49.000Z",
-   "priceEur": 68,
-   "priceOrig": "68 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/25/american-washington-d-c-palm-springs-california-and-vice-versa-160-basic-economy-290-regular-economy-roundtrip-including-all-taxes/",
-   "title": "American: Washington D.C. - Palm Springs, California (and vice versa). $160 (Basic Economy) / $290 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/25/american-washington-d-c-palm-springs-california-and-vice-versa-160-basic-economy-290-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-25T16:53:31.000Z",
-   "priceEur": 146,
-   "priceOrig": "160 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-tokyo-e579/",
-   "title": "SUMMER Full-service flights from several Italian cities to Tokyo, Japan from €579",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-tokyo-e579/",
-   "source": "Fly4Free",
-   "time": "2026-11-25T15:55:02.000Z",
-   "priceEur": 579,
-   "priceOrig": "579 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
