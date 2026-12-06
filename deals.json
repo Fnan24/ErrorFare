@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:03:59.519Z",
+ "updated": "2026-12-06T14:18:29.879Z",
  "ratesDate": "2026-12-04",
  "sources": [
   {
@@ -9,8 +9,8 @@
   },
   {
    "name": "The Flight Deal",
-   "ok": false,
-   "error": "This operation was aborted"
+   "ok": true,
+   "count": 16
   },
   {
    "name": "Reddit r/traveldeals",
@@ -19,6 +19,90 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-singapore-oman-e531/",
+   "title": "HIGH SEASON Full-service 2-in-1 flights from Frankfurt to Singapore & Oman for €531",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-singapore-oman-e531/",
+   "source": "Fly4Free",
+   "time": "2026-12-06T14:00:03.000Z",
+   "priceEur": 531,
+   "priceOrig": "531 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-barcelona-to-new-york-e349-2/",
+   "title": "CHEAP Non-stop flights from Barcelona to New York for €349",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-barcelona-to-new-york-e349-2/",
+   "source": "Fly4Free",
+   "time": "2026-12-06T13:00:11.000Z",
+   "priceEur": 349,
+   "priceOrig": "349 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e57-3/",
+   "title": "HIGH SEASON 4* The Phu Beach Hotel in Krabi, Thailand for €57/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e57-3/",
+   "source": "Fly4Free",
+   "time": "2026-12-06T12:00:09.000Z",
+   "priceEur": 57,
+   "priceOrig": "57 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-taiwan-e468/",
+   "title": "Cheap full-service flights from Germany to Taiwan from €468",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-taiwan-e468/",
+   "source": "Fly4Free",
+   "time": "2026-12-06T11:00:52.000Z",
+   "priceEur": 468,
+   "priceOrig": "468 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/lot-flights-from-prague-to-vietnam-thailand-e523/",
+   "title": "LOT flights from Prague to Vietnam & Thailand from €523",
+   "link": "https://www.fly4free.com/flight-deals/europe/lot-flights-from-prague-to-vietnam-thailand-e523/",
+   "source": "Fly4Free",
+   "time": "2026-12-06T10:00:51.000Z",
+   "priceEur": 523,
+   "priceOrig": "523 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-sydney-e665/",
+   "title": "Australia is calling Full-service flights from Frankfurt to Sydney for €665",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-sydney-e665/",
+   "source": "Fly4Free",
+   "time": "2026-12-06T09:00:42.000Z",
+   "priceEur": 665,
+   "priceOrig": "665 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e380/",
+   "title": "Fares down! Cheap flights from many European cities to Cape Town, South Africa from €380",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e380/",
+   "source": "Fly4Free",
+   "time": "2026-12-06T08:00:00.000Z",
+   "priceEur": 380,
+   "priceOrig": "380 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-switzerland-to-bali-e669/",
    "title": "Qatar Airways flights from several German cities to Bali, Indonesia from €669",
@@ -44,6 +128,42 @@
    "cabin": "economy"
   },
   {
+   "id": "https://www.theflightdeal.com/2026/12/05/united-san-francisco-cozumel-mexico-395-basic-economy-525-regular-economy-roundtrip-including-all-taxes/",
+   "title": "United: San Francisco – Cozumel, Mexico. $395 (Basic Economy) / $525 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/united-san-francisco-cozumel-mexico-395-basic-economy-525-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T19:53:20.000Z",
+   "priceEur": 366,
+   "priceOrig": "395 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/american-los-angeles-charleston-south-carolina-and-vice-versa-298-basic-economy-428-regular-economy-roundtrip-including-all-taxes/",
+   "title": "American: Los Angeles - Charleston, South Carolina (and vice versa). $298 (Basic Economy) / $428 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/american-los-angeles-charleston-south-carolina-and-vice-versa-298-basic-economy-428-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T19:28:06.000Z",
+   "priceEur": 276,
+   "priceOrig": "298 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/american-portland-orlando-florida-and-vice-versa-196-basic-economy-326-regular-economy-roundtrip-including-all-taxes/",
+   "title": "American: Portland - Orlando, Florida (and vice versa). $196 (Basic Economy) / $326 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/american-portland-orlando-florida-and-vice-versa-196-basic-economy-326-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T19:23:13.000Z",
+   "priceEur": 181,
+   "priceOrig": "196 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
    "id": "https://www.fly4free.com/flight-deals/europe/10-unusual-train-journeys-across-europe-panoramic-routes-night-trains-and-historic-railways/",
    "title": "10 unusual train journeys across Europe: panoramic routes, night trains and historic railways",
    "link": "https://www.fly4free.com/flight-deals/europe/10-unusual-train-journeys-across-europe-panoramic-routes-night-trains-and-historic-railways/",
@@ -51,6 +171,18 @@
    "time": "2026-12-05T19:23:11.000Z",
    "priceEur": null,
    "priceOrig": null,
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/united-phoenix-bangkok-thailand-846-basic-economy-1046-regular-economy-roundtrip-including-all-taxes/",
+   "title": "United: Phoenix - Bangkok, Thailand. $846 (Basic Economy) / $1,046 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/united-phoenix-bangkok-thailand-846-basic-economy-1046-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T19:18:17.000Z",
+   "priceEur": 783,
+   "priceOrig": "846 USD",
    "error": false,
    "oneway": false,
    "cabin": "economy"
@@ -68,6 +200,54 @@
    "cabin": "economy"
   },
   {
+   "id": "https://www.theflightdeal.com/2026/12/05/american-newark-colorado-springs-texas-and-vice-versa-160-basic-economy-280-regular-economy-roundtrip-including-all-taxes/",
+   "title": "American: Newark - Colorado Springs, Texas (and vice versa). $160 (Basic Economy) / $280 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/american-newark-colorado-springs-texas-and-vice-versa-160-basic-economy-280-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T18:53:06.000Z",
+   "priceEur": 148,
+   "priceOrig": "160 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/delta-san-francisco-tulum-mexico-380-basic-economy-500-regular-economy-roundtrip-including-all-taxes/",
+   "title": "Delta: San Francisco - Tulum, Mexico. $380 (Basic Economy) / $500 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/delta-san-francisco-tulum-mexico-380-basic-economy-500-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T18:23:46.000Z",
+   "priceEur": 352,
+   "priceOrig": "380 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/qatar-airways-philadelphia-mumbai-india-860-roundtrip-including-all-taxes/",
+   "title": "Qatar Airways: Philadelphia - Mumbai, India. $860. Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/qatar-airways-philadelphia-mumbai-india-860-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T18:13:08.000Z",
+   "priceEur": 796,
+   "priceOrig": "860 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/delta-seattle-new-delhi-india-841-basic-economy-991-regular-economy-roundtrip-including-all-taxes/",
+   "title": "Delta: Seattle – New Delhi, India. $841 (Basic Economy) / $991 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/delta-seattle-new-delhi-india-841-basic-economy-991-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T18:03:27.000Z",
+   "priceEur": 779,
+   "priceOrig": "841 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-kuwait-sri-lanka-e465/",
    "title": "3-in-1 trip from Bucharest Istanbul, Kuwait & Sri Lanka over Peak Season for €458",
    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-kuwait-sri-lanka-e465/",
@@ -80,6 +260,78 @@
    "cabin": "economy"
   },
   {
+   "id": "https://www.theflightdeal.com/2026/12/05/american-los-angeles-san-juan-puerto-rico-306-basic-economy-436-regular-economy-roundtrip-including-all-taxes/",
+   "title": "American: Los Angeles - San Juan, Puerto Rico. $306 (Basic Economy) / $436 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/american-los-angeles-san-juan-puerto-rico-306-basic-economy-436-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T17:53:59.000Z",
+   "priceEur": 283,
+   "priceOrig": "306 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/qatar-airways-dallas-tashkent-uzbekistan-876-roundtrip-including-all-taxes/",
+   "title": "Qatar Airways: Dallas - Tashkent, Uzbekistan. $876. Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/qatar-airways-dallas-tashkent-uzbekistan-876-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T17:43:43.000Z",
+   "priceEur": 811,
+   "priceOrig": "876 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/united-chicago-aguadilla-puerto-rico-310-basic-economy-410-regular-economy-roundtrip-including-all-taxes/",
+   "title": "United: Chicago - Aguadilla, Puerto Rico. $310 (Basic Economy) / $410 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/united-chicago-aguadilla-puerto-rico-310-basic-economy-410-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T17:33:29.000Z",
+   "priceEur": 287,
+   "priceOrig": "310 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/delta-miami-mumbai-india-864-basic-economy-1014-regular-economy-roundtrip-including-all-taxes/",
+   "title": "Delta: Miami - Mumbai, India. $864 (Basic Economy) / $1,014 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/delta-miami-mumbai-india-864-basic-economy-1014-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T17:23:16.000Z",
+   "priceEur": 800,
+   "priceOrig": "864 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/american-newark-austin-texas-and-vice-versa-160-basic-economy-280-regular-economy-roundtrip-including-all-taxes/",
+   "title": "American: Newark - Austin, Texas (and vice versa). $160 (Basic Economy) / $280 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/american-newark-austin-texas-and-vice-versa-160-basic-economy-280-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T17:13:45.000Z",
+   "priceEur": 148,
+   "priceOrig": "160 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/copa-air-boston-rio-de-janeiro-brazil-489-basic-economy-693-regular-economy-roundtrip-including-all-taxes/",
+   "title": "Copa Air: Boston - Rio de Janeiro, Brazil. $489 (Basic Economy / $693 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/copa-air-boston-rio-de-janeiro-brazil-489-basic-economy-693-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T17:03:35.000Z",
+   "priceEur": 453,
+   "priceOrig": "489 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
    "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-warsaw-e56/",
    "title": "High-floor city stay in Warsaw Highly rated 4 Leonardo Royal Hotel for €56/double",
    "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-warsaw-e56/",
@@ -87,6 +339,18 @@
    "time": "2026-12-05T17:00:39.000Z",
    "priceEur": 56,
    "priceOrig": "56 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/05/the-shorthaul-jetblue-baltimore-fort-lauderdale-and-vice-versa-117-basic-economy-187-regular-economy-roundtrip-including-all-taxes/",
+   "title": "The Shorthaul - jetBlue: Baltimore - Fort Lauderdale (and vice versa). $117 (Basic Economy) / $187 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/05/the-shorthaul-jetblue-baltimore-fort-lauderdale-and-vice-versa-117-basic-economy-187-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-05T16:53:39.000Z",
+   "priceEur": 108,
+   "priceOrig": "117 USD",
    "error": false,
    "oneway": false,
    "cabin": "economy"
@@ -3351,198 +3615,6 @@
    "time": "2026-11-26T17:23:56.000Z",
    "priceEur": 486,
    "priceOrig": "533 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/26/united-newark-athens-greece-548-basic-economy-788-regular-economy-roundtrip-including-all-taxes/",
-   "title": "United: Newark - Athens, Greece. $548 (Basic Economy) / $788 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/26/united-newark-athens-greece-548-basic-economy-788-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-26T17:13:46.000Z",
-   "priceEur": 499,
-   "priceOrig": "548 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/26/scandinavian-airlines-boston-gothenburg-sweden-401-basic-economy-501-regular-economy-roundtrip-including-all-taxes/",
-   "title": "Scandinavian Airlines: Boston - Gothenburg, Sweden. $401 (Basic Economy) / $501 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/26/scandinavian-airlines-boston-gothenburg-sweden-401-basic-economy-501-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-26T17:03:22.000Z",
-   "priceEur": 365,
-   "priceOrig": "401 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/11/26/scandinavian-airlines-washington-d-c-stavanger-norway-447-basic-economy-547-regular-economy-roundtrip-including-all-taxes/",
-   "title": "Scandinavian Airlines: Washington D.C. - Stavanger, Norway. $447 (Basic Economy) / $547 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/11/26/scandinavian-airlines-washington-d-c-stavanger-norway-447-basic-economy-547-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-11-26T16:53:42.000Z",
-   "priceEur": 407,
-   "priceOrig": "447 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lisbon-e57-2/",
-   "title": "Well-rated 4* Hills Hotel Lisboa in Lisbon for €57/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lisbon-e57-2/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T16:50:55.000Z",
-   "priceEur": 57,
-   "priceOrig": "57 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-mauritius-e425/",
-   "title": "PRICE DROP Cheap non-stop flights from Frankfurt to tropical Mauritius for €425",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-mauritius-e425/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T15:45:10.000Z",
-   "priceEur": 425,
-   "priceOrig": "425 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/hotel/4-star-hotel-in-florence-e57/",
-   "title": "Well-rated 4 Wyndham Garden Florence from €57/double",
-   "link": "https://www.fly4free.com/hotel/4-star-hotel-in-florence-e57/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T15:00:35.000Z",
-   "priceEur": 57,
-   "priceOrig": "57 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-singapore-e473/",
-   "title": "HIGH SEASON Cheap full-service flights from Madrid to Singapore for €473",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-singapore-e473/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T14:00:19.000Z",
-   "priceEur": 473,
-   "priceOrig": "473 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/ryanair-cyber-week-2026/",
-   "title": "Ryanair Cyber Week! Buy one get one half price",
-   "link": "https://www.fly4free.com/flight-deals/europe/ryanair-cyber-week-2026/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T13:30:31.000Z",
-   "priceEur": null,
-   "priceOrig": null,
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-cebu-p444/",
-   "title": "Cheap full-service flights from London to Cebu, Philippines from £444",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-cebu-p444/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T13:00:22.000Z",
-   "priceEur": 532,
-   "priceOrig": "444 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-phuket-e53-3/",
-   "title": "THAILAND HIGH SEASON 4* The Oceanic Sportel in Phuket for €53/double or €64 with breakfast",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-phuket-e53-3/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T11:55:52.000Z",
-   "priceEur": 53,
-   "priceOrig": "53 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-central-south-america-e390/",
-   "title": "Excellent deal! Cheap flights from Madrid to Costa Rica, Panama, Peru & Bolivia from €390",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-central-south-america-e390/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T10:55:52.000Z",
-   "priceEur": 390,
-   "priceOrig": "390 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/volotea-sale/",
-   "title": "Volotea SALE Flights across Europe from only €1 one-way",
-   "link": "https://www.fly4free.com/flight-deals/europe/volotea-sale/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T09:46:18.000Z",
-   "priceEur": 1,
-   "priceOrig": "1 EUR",
-   "error": false,
-   "oneway": true,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seattle-e445/",
-   "title": "Off to the US West Coast Cheap flights from many European cities to Seattle from €445",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-seattle-e445/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T09:00:25.000Z",
-   "priceEur": 445,
-   "priceOrig": "445 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/norse-atlantic-airways-cancels-all-flights-on-26-november/",
-   "title": "Norse Atlantic Airways cancels all flights on 26 November and warns of possible bankruptcy",
-   "link": "https://www.fly4free.com/flight-deals/europe/norse-atlantic-airways-cancels-all-flights-on-26-november/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T08:41:38.000Z",
-   "priceEur": null,
-   "priceOrig": null,
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-south-korea-e563/",
-   "title": "LOT non-stop flights from Warsaw to South Korea for €563",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-south-korea-e563/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T08:00:17.000Z",
-   "priceEur": 563,
-   "priceOrig": "563 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-2/",
-   "title": "XMAS & NYE Cheap non-stop flights from Paris to Calgary - gateway to amazing Banff National Park in Canada for €342",
-   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-2/",
-   "source": "Fly4Free",
-   "time": "2026-11-26T07:00:10.000Z",
-   "priceEur": 342,
-   "priceOrig": "342 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
