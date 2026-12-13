@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:35:47.136Z",
+ "updated": "2026-12-13T09:03:49.175Z",
  "ratesDate": "2026-12-11",
  "sources": [
   {
@@ -19,6 +19,42 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-3/",
+   "title": "Discover the amazing Banff National Park! Cheap non-stop flights from Paris to Calgary, Canada for €342",
+   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-3/",
+   "source": "Fly4Free",
+   "time": "2026-12-13T09:00:14.000Z",
+   "priceEur": 342,
+   "priceOrig": "342 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cape-verde-e199-2/",
+   "title": "Cheap direct flights from Amsterdam to the island of Sal, Cape Verde for €199",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cape-verde-e199-2/",
+   "source": "Fly4Free",
+   "time": "2026-12-13T08:00:25.000Z",
+   "priceEur": 199,
+   "priceOrig": "199 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e519/",
+   "title": "Xmas in Sri Lanka Full-service direct charter flights from Poland to Colombo from €519",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e519/",
+   "source": "Fly4Free",
+   "time": "2026-12-12T20:55:20.000Z",
+   "priceEur": 519,
+   "priceOrig": "519 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.theflightdeal.com/2026/12/12/singapore-air-san-francisco-penang-malaysia-637-roundtrip-including-all-taxes/",
    "title": "Singapore Air: San Francisco - Penang, Malaysia. $637. Roundtrip, including all Taxes",
@@ -3579,42 +3615,6 @@
    "time": "2026-12-03T13:48:46.000Z",
    "priceEur": null,
    "priceOrig": null,
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-spain-to-indonesia-e487/",
-   "title": "Full-service flights from Italy & Spain to Indonesia from €487",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-spain-to-indonesia-e487/",
-   "source": "Fly4Free",
-   "time": "2026-12-03T13:00:11.000Z",
-   "priceEur": 487,
-   "priceOrig": "487 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-rome-italy-e69/",
-   "title": "Rome city break Stay at the well-rated 4 Eurostars Roma Aeterna for €69/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-rome-italy-e69/",
-   "source": "Fly4Free",
-   "time": "2026-12-03T12:00:16.000Z",
-   "priceEur": 69,
-   "priceOrig": "69 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-cancun-e577/",
-   "title": "HIGH SEASON Flights from Brussels to Cancun, Mexico for €577",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-cancun-e577/",
-   "source": "Fly4Free",
-   "time": "2026-12-03T11:00:14.000Z",
-   "priceEur": 577,
-   "priceOrig": "577 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
