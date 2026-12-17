@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:24:03.162Z",
+ "updated": "2026-12-17T11:34:29.462Z",
  "ratesDate": "2026-12-16",
  "sources": [
   {
@@ -19,6 +19,66 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/",
+   "title": "Tropical Xmas in Kenya Full-service direct charter flights from Warsaw to Mombasa for €379",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/",
+   "source": "Fly4Free",
+   "time": "2026-12-17T10:50:18.000Z",
+   "priceEur": 379,
+   "priceOrig": "379 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/",
+   "title": "Full-service flights from Budapest & Warsaw to Macau 🇲🇴 from €514",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/",
+   "source": "Fly4Free",
+   "time": "2026-12-17T10:00:07.000Z",
+   "priceEur": 514,
+   "priceOrig": "514 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/",
+   "title": "Turkish Airlines flights from many European cities to Bangkok, Thailand from €518",
+   "link": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/",
+   "source": "Fly4Free",
+   "time": "2026-12-17T09:00:14.000Z",
+   "priceEur": 518,
+   "priceOrig": "518 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/",
+   "title": "Holiday in Bali, Indonesia for €693 p.p. Flights from Vienna + 9-night stay at well-rated 4* hotel",
+   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/",
+   "source": "Fly4Free",
+   "time": "2026-12-17T08:00:40.000Z",
+   "priceEur": 693,
+   "priceOrig": "693 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/",
+   "title": "HIGH SEASON Full-service flights from Amsterdam to Bangkok & Phuket, Thailand from €548",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/",
+   "source": "Fly4Free",
+   "time": "2026-12-17T07:00:58.000Z",
+   "priceEur": 548,
+   "priceOrig": "548 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-milan-e87/",
    "title": "Recently renovated 4-star hotel in Milan — contemporary design in a historic palazzo for €87/double",
@@ -45,7 +105,7 @@
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-maldives-e513/",
-   "title": "Maldives from €513 return! Etihad flights from several European cities",
+   "title": "Maldives from €513! Etihad flights from several European cities",
    "link": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-maldives-e513/",
    "source": "Fly4Free",
    "time": "2026-12-16T20:00:36.000Z",
@@ -3555,66 +3615,6 @@
    "time": "2026-12-07T13:00:36.000Z",
    "priceEur": 455,
    "priceOrig": "455 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-gili-trawangan-e38-2/",
-   "title": "Well-rated 4* hotel in exotic Gili Islands, Indonesia for €38/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-gili-trawangan-e38-2/",
-   "source": "Fly4Free",
-   "time": "2026-12-07T12:00:36.000Z",
-   "priceEur": 38,
-   "priceOrig": "38 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-the-philippines-e544/",
-   "title": "HIGH SEASON Full-service flights from Brussels to the Philippines for €544",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-the-philippines-e544/",
-   "source": "Fly4Free",
-   "time": "2026-12-07T11:00:26.000Z",
-   "priceEur": 544,
-   "priceOrig": "544 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-zimbabwe-p568/",
-   "title": "Good deal Full-service flights from London to Zimbabwe for £568",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-zimbabwe-p568/",
-   "source": "Fly4Free",
-   "time": "2026-12-07T10:00:46.000Z",
-   "priceEur": 681,
-   "priceOrig": "568 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e623/",
-   "title": "Cheap holiday in Phuket, Thailand for €623 p.p. Flights from Prague + 10-night stay at well-rated 4* hotel",
-   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e623/",
-   "source": "Fly4Free",
-   "time": "2026-12-07T09:00:46.000Z",
-   "priceEur": 623,
-   "priceOrig": "623 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e298/",
-   "title": "Last-minute deal to Cape Verde Cheap full-service direct charter flights from Warsaw to Sal for €298",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e298/",
-   "source": "Fly4Free",
-   "time": "2026-12-07T08:00:46.000Z",
-   "priceEur": 298,
-   "priceOrig": "298 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
