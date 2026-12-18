@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:23:40.374Z",
+ "updated": "2026-12-18T11:08:32.265Z",
  "ratesDate": "2026-12-17",
  "sources": [
   {
@@ -19,6 +19,54 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-prague-e381/",
+   "title": "Red Sea escape Holiday in Hurghada, Egypt for €381 p.p: Flights from Prague + 7-night All Inclusive stay at well-rated 4* resort",
+   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-prague-e381/",
+   "source": "Fly4Free",
+   "time": "2026-12-18T10:25:18.000Z",
+   "priceEur": 381,
+   "priceOrig": "381 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/",
+   "title": "Winter escape to Cape Verde Cheap direct flights from Brussels to the island of Boa Vista for €283",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/",
+   "source": "Fly4Free",
+   "time": "2026-12-18T09:30:06.000Z",
+   "priceEur": 283,
+   "priceOrig": "283 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/",
+   "title": "HIGH SEASON Flights from several European cities to Sri Lanka from €536",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/",
+   "source": "Fly4Free",
+   "time": "2026-12-18T08:35:46.000Z",
+   "priceEur": 536,
+   "priceOrig": "536 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/",
+   "title": "Full-service flights from Paris to Bali, Indonesia for €576",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/",
+   "source": "Fly4Free",
+   "time": "2026-12-18T07:42:41.000Z",
+   "priceEur": 576,
+   "priceOrig": "576 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/",
    "title": "🇷🇪 Indian Ocean adventure! Cheap non-stop flights from Paris to Réunion for €499",
@@ -3555,66 +3603,6 @@
    "time": "2026-12-08T12:30:06.000Z",
    "priceEur": 625,
    "priceOrig": "625 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-danubius-hotel-in-budapest/",
-   "title": "Stylish Budapest stay Recently renovated 4* Danubius hotel with indoor pool for just €58/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-danubius-hotel-in-budapest/",
-   "source": "Fly4Free",
-   "time": "2026-12-08T11:00:33.000Z",
-   "priceEur": 58,
-   "priceOrig": "58 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-milan-to-malaysia-e445/",
-   "title": "Cheap full-service flights from Milan to many Asian destinations from €445",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-milan-to-malaysia-e445/",
-   "source": "Fly4Free",
-   "time": "2026-12-08T10:00:29.000Z",
-   "priceEur": 445,
-   "priceOrig": "445 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-chicago-and-new-york-e521/",
-   "title": "LOT direct flights from Warsaw to Chicago & New York from €521",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-chicago-and-new-york-e521/",
-   "source": "Fly4Free",
-   "time": "2026-12-08T09:00:12.000Z",
-   "priceEur": 521,
-   "priceOrig": "521 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-budapest-e345/",
-   "title": "Holiday in Hurghada, Egypt for €345 p.p. Flights from Budapest + 7-night All Inclusive stay at well-rated 4* resort",
-   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-budapest-e345/",
-   "source": "Fly4Free",
-   "time": "2026-12-08T08:00:26.000Z",
-   "priceEur": 345,
-   "priceOrig": "345 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-cape-town-e566/",
-   "title": "South Africa's Summer Turkish Airlines flights from Vienna to Cape Town for €566",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-cape-town-e566/",
-   "source": "Fly4Free",
-   "time": "2026-12-08T07:00:12.000Z",
-   "priceEur": 566,
-   "priceOrig": "566 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
