@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:18:21.304Z",
+ "updated": "2026-12-19T10:37:44.846Z",
  "ratesDate": "2026-12-18",
  "sources": [
   {
@@ -19,6 +19,42 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578/",
+   "title": "PEAK SEASON Non-stop flights from Frankfurt to exotic Maldives for €578",
+   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578/",
+   "source": "Fly4Free",
+   "time": "2026-12-19T10:00:56.000Z",
+   "priceEur": 578,
+   "priceOrig": "578 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/emirates-flights-from-europe-to-south-east-asia-e547/",
+   "title": "Emirates deal Full-service flights from many European cities to South East Asia from €547",
+   "link": "https://www.fly4free.com/flight-deals/europe/emirates-flights-from-europe-to-south-east-asia-e547/",
+   "source": "Fly4Free",
+   "time": "2026-12-19T09:00:37.000Z",
+   "priceEur": 547,
+   "priceOrig": "547 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e307/",
+   "title": "Price drop for your tropical Xmas in Kenya Full-service direct charter flights from Warsaw to Mombasa for €307",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e307/",
+   "source": "Fly4Free",
+   "time": "2026-12-19T08:00:08.000Z",
+   "priceEur": 307,
+   "priceOrig": "307 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dhiffushi-e101-2/",
    "title": "Full Board Maldives stay at a 4-star sea-view hotel on the Dhiffushi island from €106/double",
@@ -3567,54 +3603,6 @@
    "time": "2026-12-09T11:00:23.000Z",
    "priceEur": 456,
    "priceOrig": "456 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-vienna-to-chicago-los-angeles-e537/",
-   "title": "SUMMER Austrian Airlines direct flights from Vienna to Chicago & Los Angeles from €537. Open-jaw for €571",
-   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-vienna-to-chicago-los-angeles-e537/",
-   "source": "Fly4Free",
-   "time": "2026-12-09T10:00:02.000Z",
-   "priceEur": 537,
-   "priceOrig": "537 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-namibia-e552/",
-   "title": "Adventure time in Africa 🇳🇦 Flights from many European cities to Namibia from €552",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-namibia-e552/",
-   "source": "Fly4Free",
-   "time": "2026-12-09T09:00:01.000Z",
-   "priceEur": 552,
-   "priceOrig": "552 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e417/",
-   "title": "Cheap non-stop flights from Dusseldorf to Curaçao for €417",
-   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e417/",
-   "source": "Fly4Free",
-   "time": "2026-12-09T08:00:40.000Z",
-   "priceEur": 417,
-   "priceOrig": "417 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/",
-   "title": "Last-minute holiday in Cape Verde for €801 p.p. Cheap direct flights from Warsaw + 7-night All-Inclusive stay at 4* Melià resort",
-   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/",
-   "source": "Fly4Free",
-   "time": "2026-12-09T07:00:14.000Z",
-   "priceEur": 801,
-   "priceOrig": "801 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
