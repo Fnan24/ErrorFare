@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:49:11.933Z",
+ "updated": "2026-12-20T10:43:28.009Z",
  "ratesDate": "2026-12-18",
  "sources": [
   {
@@ -19,6 +19,42 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
+   "title": "Full-service direct flights from Amsterdam to Mumbai, India from €491",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
+   "source": "Fly4Free",
+   "time": "2026-12-20T10:00:51.000Z",
+   "priceEur": 491,
+   "priceOrig": "491 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/",
+   "title": "Full-service flights from many European cities to Sri Lanka from £480/€529",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/",
+   "source": "Fly4Free",
+   "time": "2026-12-20T09:00:47.000Z",
+   "priceEur": 574,
+   "priceOrig": "480 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/",
+   "title": "HIGH SEASON Full-service flights from Paris to Bangkok, Thailand for €570",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/",
+   "source": "Fly4Free",
+   "time": "2026-12-20T08:00:14.000Z",
+   "priceEur": 570,
+   "priceOrig": "570 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-mumbai-e385/",
    "title": "Cheap flights from Vienna to Mumbai, India for €385",
@@ -3555,54 +3591,6 @@
    "time": "2026-12-10T11:50:28.000Z",
    "priceEur": 548,
    "priceOrig": "548 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-australia-p521/",
-   "title": "Explore Australia! Cheap full-service flights from London to Melbourne & Sydney from £521",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-australia-p521/",
-   "source": "Fly4Free",
-   "time": "2026-12-10T10:00:41.000Z",
-   "priceEur": 624,
-   "priceOrig": "521 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-langkawi-from-vienna-e696/",
-   "title": "Holiday in Langkawi, Malaysia for €696 p.p. Flights from Vienna + 9-night stay at highly rated 4* hotel",
-   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-langkawi-from-vienna-e696/",
-   "source": "Fly4Free",
-   "time": "2026-12-10T09:00:09.000Z",
-   "priceEur": 696,
-   "priceOrig": "696 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-port-elizabeth-e521/",
-   "title": "Full-service flights from Frankfurt to Port Elizabeth, South Africa for €521",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-port-elizabeth-e521/",
-   "source": "Fly4Free",
-   "time": "2026-12-10T08:00:07.000Z",
-   "priceEur": 521,
-   "priceOrig": "521 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-new-york-e491/",
-   "title": "XMAS & NYE Air France/KLM flights from Bucharest to New York for €491",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-new-york-e491/",
-   "source": "Fly4Free",
-   "time": "2026-12-10T07:00:08.000Z",
-   "priceEur": 491,
-   "priceOrig": "491 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
