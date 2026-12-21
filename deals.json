@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:20:24.261Z",
+ "updated": "2026-12-21T12:51:13.725Z",
  "ratesDate": "2026-12-18",
  "sources": [
   {
@@ -19,6 +19,90 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-barcelona-e73/",
+   "title": "Barcelona city break Well-rated and central 4* Ikonik Ramblas for €73/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-barcelona-e73/",
+   "source": "Fly4Free",
+   "time": "2026-12-21T12:00:11.000Z",
+   "priceEur": 73,
+   "priceOrig": "73 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/wizz-air-adds-six-routes-from-bulgaria/",
+   "title": "From the Black Sea to the Baltic and the Alps: Wizz Air adds six routes from Bulgaria",
+   "link": "https://www.fly4free.com/flight-deals/europe/wizz-air-adds-six-routes-from-bulgaria/",
+   "source": "Fly4Free",
+   "time": "2026-12-21T11:27:48.000Z",
+   "priceEur": null,
+   "priceOrig": null,
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-thailand-p394/",
+   "title": "Thailand's High Season Cheap full-service flights from London to major Thai cities from £394",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-thailand-p394/",
+   "source": "Fly4Free",
+   "time": "2026-12-21T11:00:05.000Z",
+   "priceEur": 471,
+   "priceOrig": "394 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e444/",
+   "title": "Fare cut Cheap flights from many European cities to Mexico’s Pacific Coast from €444",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e444/",
+   "source": "Fly4Free",
+   "time": "2026-12-21T10:00:52.000Z",
+   "priceEur": 444,
+   "priceOrig": "444 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-asia-e468/",
+   "title": "Special fares! Cheap high season full-service flights from Dublin to South East Asia from €468",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-asia-e468/",
+   "source": "Fly4Free",
+   "time": "2026-12-21T09:00:00.000Z",
+   "priceEur": 468,
+   "priceOrig": "468 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seattle-p398/",
+   "title": "Cheap British Airways non-stop flights from London to Seattle for £398",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-seattle-p398/",
+   "source": "Fly4Free",
+   "time": "2026-12-21T08:00:15.000Z",
+   "priceEur": 476,
+   "priceOrig": "398 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-prague-bucharest-to-abu-dhabi-and-sri-lanka-e572/",
+   "title": "PEAK SEASON 2-in-1 flights from Vienna, Prague & Bucharest to Abu Dhabi & Sri Lanka from €562",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-prague-bucharest-to-abu-dhabi-and-sri-lanka-e572/",
+   "source": "Fly4Free",
+   "time": "2026-12-21T07:00:43.000Z",
+   "priceEur": 562,
+   "priceOrig": "562 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-london-to-saint-lucia-p527/",
    "title": "BEST SEASON British Airways direct flights from London to exotic Saint Lucia for £527",
@@ -3471,90 +3555,6 @@
    "time": "2026-12-11T14:00:30.000Z",
    "priceEur": 331,
    "priceOrig": "331 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e493/",
-   "title": "🇷🇪 Réunion from €493 return! Direct flights from Paris to the Indian Ocean",
-   "link": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e493/",
-   "source": "Fly4Free",
-   "time": "2026-12-11T12:30:51.000Z",
-   "priceEur": 493,
-   "priceOrig": "493 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/eurostars-hotel-in-valencia/",
-   "title": "Grab some sunshine in Spain! 🇪🇸 4-star Eurostars hotel in Valencia from €60/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/eurostars-hotel-in-valencia/",
-   "source": "Fly4Free",
-   "time": "2026-12-11T11:30:14.000Z",
-   "priceEur": 60,
-   "priceOrig": "60 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-istanbul-to-seoul-e137/",
-   "title": "HOT Cheap full-service flights from Istanbul to South Korea from €137 one-way or €260 return",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-istanbul-to-seoul-e137/",
-   "source": "Fly4Free",
-   "time": "2026-12-11T10:35:08.000Z",
-   "priceEur": 137,
-   "priceOrig": "137 EUR",
-   "error": false,
-   "oneway": true,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-aruba-bonaire-curacao-e435/",
-   "title": "Prices down! Cheap direct flights from Amsterdam to Aruba, Bonaire & Curacao from €435",
-   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-aruba-bonaire-curacao-e435/",
-   "source": "Fly4Free",
-   "time": "2026-12-11T10:01:00.000Z",
-   "priceEur": 435,
-   "priceOrig": "435 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-budapest-to-mumbai-e437/",
-   "title": "British Airways flights from Budapest to Mumbai, India for €437",
-   "link": "https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-budapest-to-mumbai-e437/",
-   "source": "Fly4Free",
-   "time": "2026-12-11T09:03:55.000Z",
-   "priceEur": 437,
-   "priceOrig": "437 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-the-philippines-e467/",
-   "title": "Fare cut Cheap full-service flights from Frankfurt to the Philippines for €467",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-the-philippines-e467/",
-   "source": "Fly4Free",
-   "time": "2026-12-11T08:05:15.000Z",
-   "priceEur": 467,
-   "priceOrig": "467 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-san-francisco-e475/",
-   "title": "Off to the West Coast! Flights from many European cities to San Francisco, California from €475",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-san-francisco-e475/",
-   "source": "Fly4Free",
-   "time": "2026-12-11T07:05:10.000Z",
-   "priceEur": 475,
-   "priceOrig": "475 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
