@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:37:40.390Z",
+ "updated": "2026-12-22T12:33:20.567Z",
  "ratesDate": "2026-12-21",
  "sources": [
   {
@@ -19,6 +19,78 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/business-class-london-bangkok/",
+   "title": "Amazing business class deal! Gulf Air flights from London to Bangkok, Thailand for £1375",
+   "link": "https://www.fly4free.com/flight-deals/europe/business-class-london-bangkok/",
+   "source": "Fly4Free",
+   "time": "2026-12-22T12:15:24.000Z",
+   "priceEur": 1642,
+   "priceOrig": "1375 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "premium"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/cheap-5-star-hotel-in-paris/",
+   "title": "5-star boutique Paris stay with private pool & gorgeous retro interiors — from €196/night",
+   "link": "https://www.fly4free.com/flight-deals/europe/cheap-5-star-hotel-in-paris/",
+   "source": "Fly4Free",
+   "time": "2026-12-22T11:00:06.000Z",
+   "priceEur": 196,
+   "priceOrig": "196 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/",
+   "title": "Australian Summer Cheap full-service flights from Italy to Sydney from €665",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/",
+   "source": "Fly4Free",
+   "time": "2026-12-22T10:03:25.000Z",
+   "priceEur": 665,
+   "priceOrig": "665 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-berlin-to-kuuasamo-e105/",
+   "title": "Aurora hunting and skiing in Finland! Cheap direct flights from Berlin to Kuuasamo for €105",
+   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-berlin-to-kuuasamo-e105/",
+   "source": "Fly4Free",
+   "time": "2026-12-22T09:06:25.000Z",
+   "priceEur": 105,
+   "priceOrig": "105 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vilnius-to-bali-e679/",
+   "title": "KLM flights from the Baltic countries to Bali, Indonesia from €667",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vilnius-to-bali-e679/",
+   "source": "Fly4Free",
+   "time": "2026-12-22T08:09:36.000Z",
+   "priceEur": 667,
+   "priceOrig": "667 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/",
+   "title": "HIGH SEASON Cheap full-service flights from Amsterdam to Malaysia & Thailand from €515",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/",
+   "source": "Fly4Free",
+   "time": "2026-12-22T07:12:38.000Z",
+   "priceEur": 515,
+   "priceOrig": "515 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-amsterdam-to-bali-e547/",
    "title": "PRICE DROP Full-service flights from Paris & Amsterdam to Bali, Indonesia for €547",
@@ -3519,66 +3591,6 @@
    "time": "2026-12-12T13:00:31.000Z",
    "priceEur": 472,
    "priceOrig": "394 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e68/",
-   "title": "City break in Bavaria Well-rated 4* hotel in Munich for €68/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-munich-e68/",
-   "source": "Fly4Free",
-   "time": "2026-12-12T12:00:55.000Z",
-   "priceEur": 68,
-   "priceOrig": "68 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e451-2/",
-   "title": "Off to Mexico’s Pacific Coast Cheap flights from many European cities to Baja California from €451",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e451-2/",
-   "source": "Fly4Free",
-   "time": "2026-12-12T11:00:34.000Z",
-   "priceEur": 451,
-   "priceOrig": "451 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-vienna-e311/",
-   "title": "Holiday in Fuerteventura from €311 p.p. Cheap flights from Germany & Austria + 7-night stay at well-rated aparthotel",
-   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-vienna-e311/",
-   "source": "Fly4Free",
-   "time": "2026-12-12T10:00:16.000Z",
-   "priceEur": 311,
-   "priceOrig": "311 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-budapest-to-asia-e562/",
-   "title": "HIGH SEASON Collection of full-service open-jaw flights from Budapest to South East Asia from €562",
-   "link": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-budapest-to-asia-e562/",
-   "source": "Fly4Free",
-   "time": "2026-12-12T09:00:28.000Z",
-   "priceEur": 562,
-   "priceOrig": "562 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-urumqi-istanbul-e325/",
-   "title": "Discover the spectacular Chinese region of Xinjiang 2-in-1 flights from many European cities to Urumqi & Istanbul from €325",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-urumqi-istanbul-e325/",
-   "source": "Fly4Free",
-   "time": "2026-12-12T08:05:34.000Z",
-   "priceEur": 325,
-   "priceOrig": "325 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
