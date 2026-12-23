@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:14:21.657Z",
+ "updated": "2026-12-23T12:09:10.206Z",
  "ratesDate": "2026-12-22",
  "sources": [
   {
@@ -19,6 +19,66 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-kazakhstan-e376/",
+   "title": "Cheap non-stop flights from Prague to Kazakhstan for €376",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-kazakhstan-e376/",
+   "source": "Fly4Free",
+   "time": "2026-12-23T11:00:41.000Z",
+   "priceEur": 376,
+   "priceOrig": "376 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/",
+   "title": "PEAK SEASON Turkish Airlines flights from Germany & Austria to South East Asia from €556",
+   "link": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/",
+   "source": "Fly4Free",
+   "time": "2026-12-23T10:00:12.000Z",
+   "priceEur": 556,
+   "priceOrig": "556 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/",
+   "title": "Wild Kenya awaits! Cheap flights from many European cities to Nairobi from €427. 2-in-1 with Hurghada, Egypt from €446",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/",
+   "source": "Fly4Free",
+   "time": "2026-12-23T09:00:45.000Z",
+   "priceEur": 427,
+   "priceOrig": "427 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-amsterdam-to-bali-e583/",
+   "title": "Cheap full-service flights from London & Amsterdam to Bali, Indonesia from £463",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-amsterdam-to-bali-e583/",
+   "source": "Fly4Free",
+   "time": "2026-12-23T08:02:26.000Z",
+   "priceEur": 554,
+   "priceOrig": "463 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-spain-to-usa-e325/",
+   "title": "IBERIA SALE Cheap flights from many Spanish cities to major US destinations from €325",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-spain-to-usa-e325/",
+   "source": "Fly4Free",
+   "time": "2026-12-23T07:00:07.000Z",
+   "priceEur": 325,
+   "priceOrig": "325 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-seville-e80/",
    "title": "🇪🇸 Well-rated 4* Eurostars hotel in Seville with huge outdoor pool and gardens for €56/double",
@@ -3507,66 +3567,6 @@
    "time": "2026-12-13T13:00:40.000Z",
    "priceEur": 537,
    "priceOrig": "537 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/hotel/4-star-hotel-in-florence-e68-2/",
-   "title": "Well-rated 4* hotel & spa in Florence, Tuscany for €68/double",
-   "link": "https://www.fly4free.com/hotel/4-star-hotel-in-florence-e68-2/",
-   "source": "Fly4Free",
-   "time": "2026-12-13T12:00:02.000Z",
-   "priceEur": 68,
-   "priceOrig": "68 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-fortaleza-e486-2/",
-   "title": "Collection of cheap flights from many European cities to Fortaleza, Brazil from €486",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-fortaleza-e486-2/",
-   "source": "Fly4Free",
-   "time": "2026-12-13T11:00:03.000Z",
-   "priceEur": 486,
-   "priceOrig": "486 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-vietnam-e512/",
-   "title": "Full-service flights from Frankfurt to Vietnam for €512",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-vietnam-e512/",
-   "source": "Fly4Free",
-   "time": "2026-12-13T10:00:49.000Z",
-   "priceEur": 512,
-   "priceOrig": "512 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-3/",
-   "title": "Discover the amazing Banff National Park! Cheap non-stop flights from Paris to Calgary, Canada for €342",
-   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-paris-to-calgary-e342-3/",
-   "source": "Fly4Free",
-   "time": "2026-12-13T09:00:14.000Z",
-   "priceEur": 342,
-   "priceOrig": "342 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cape-verde-e199-2/",
-   "title": "Cheap direct flights from Amsterdam to the island of Sal, Cape Verde for €199",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cape-verde-e199-2/",
-   "source": "Fly4Free",
-   "time": "2026-12-13T08:00:25.000Z",
-   "priceEur": 199,
-   "priceOrig": "199 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
