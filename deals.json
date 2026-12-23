@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:53:04.855Z",
+ "updated": "2026-12-23T01:14:21.657Z",
  "ratesDate": "2026-12-22",
  "sources": [
   {
@@ -19,6 +19,42 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-seville-e80/",
+   "title": "🇪🇸 Well-rated 4* Eurostars hotel in Seville with huge outdoor pool and gardens for €56/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-seville-e80/",
+   "source": "Fly4Free",
+   "time": "2026-12-22T21:00:05.000Z",
+   "priceEur": 56,
+   "priceOrig": "56 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/italy-to-kenya-e449/",
+   "title": "Africa is calling! Cheap flights from Italy to Kenya from €449",
+   "link": "https://www.fly4free.com/flight-deals/europe/italy-to-kenya-e449/",
+   "source": "Fly4Free",
+   "time": "2026-12-22T20:00:34.000Z",
+   "priceEur": 449,
+   "priceOrig": "449 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/22/air-canada-san-francisco-brisbane-australia-917-roundtrip-including-all-taxes/",
+   "title": "Air Canada: San Francisco - Brisbane, Australia. $917. Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/22/air-canada-san-francisco-brisbane-australia-917-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-22T19:53:10.000Z",
+   "priceEur": 858,
+   "priceOrig": "917 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.theflightdeal.com/2026/12/22/scandinavian-airlines-los-angeles-oslo-norway-570-basic-economy-670-regular-economy-roundtrip-including-all-taxes/",
    "title": "Scandinavian Airlines: Los Angeles - Oslo, Norway. $570 (Basic Economy) / $670 (Regular Economy). Roundtrip, including all Taxes",
@@ -3531,30 +3567,6 @@
    "time": "2026-12-13T08:00:25.000Z",
    "priceEur": 199,
    "priceOrig": "199 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e519/",
-   "title": "Xmas in Sri Lanka Full-service direct charter flights from Poland to Colombo from €519",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e519/",
-   "source": "Fly4Free",
-   "time": "2026-12-12T20:55:20.000Z",
-   "priceEur": 519,
-   "priceOrig": "519 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/12/12/singapore-air-san-francisco-penang-malaysia-637-roundtrip-including-all-taxes/",
-   "title": "Singapore Air: San Francisco - Penang, Malaysia. $637. Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/12/12/singapore-air-san-francisco-penang-malaysia-637-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-12-12T19:53:58.000Z",
-   "priceEur": 589,
-   "priceOrig": "637 USD",
    "error": false,
    "oneway": false,
    "cabin": "economy"
