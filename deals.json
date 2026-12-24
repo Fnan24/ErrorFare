@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:20:06.932Z",
+ "updated": "2026-12-24T12:17:54.478Z",
  "ratesDate": "2026-12-23",
  "sources": [
   {
@@ -19,6 +19,90 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-bangkok-e56-5/",
+   "title": "HIGH SEASON Well-rated 5* Oakwood Studios Sukhumvit Bangkok for €56/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-bangkok-e56-5/",
+   "source": "Fly4Free",
+   "time": "2026-12-24T12:00:43.000Z",
+   "priceEur": 56,
+   "priceOrig": "56 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/ryanair-to-launch-four-routes-to-zaragoza-spain/",
+   "title": "Ryanair will launch four routes to Zaragoza, Spain from Poland, Slovakia, Portugal, and Germany",
+   "link": "https://www.fly4free.com/flight-deals/europe/ryanair-to-launch-four-routes-to-zaragoza-spain/",
+   "source": "Fly4Free",
+   "time": "2026-12-24T11:32:32.000Z",
+   "priceEur": null,
+   "priceOrig": null,
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-prague-to-india-e442/",
+   "title": "Etihad Airways flights from Prague to New Delhi & Mumbai, India from €442",
+   "link": "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-prague-to-india-e442/",
+   "source": "Fly4Free",
+   "time": "2026-12-24T11:00:04.000Z",
+   "priceEur": 442,
+   "priceOrig": "442 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/aer-lingus-flights-from-spain-italy-to-usa-e306/",
+   "title": "AER LINGUS SALE Cheap flights from many European cities to major US destinations from €306",
+   "link": "https://www.fly4free.com/flight-deals/europe/aer-lingus-flights-from-spain-italy-to-usa-e306/",
+   "source": "Fly4Free",
+   "time": "2026-12-24T10:00:40.000Z",
+   "priceEur": 306,
+   "priceOrig": "306 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-dominican-republic-e545/",
+   "title": "Caribbean calling! Flights from Brussels to the Dominican Republic for €545",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-dominican-republic-e545/",
+   "source": "Fly4Free",
+   "time": "2026-12-24T09:00:47.000Z",
+   "priceEur": 545,
+   "priceOrig": "545 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/",
+   "title": "Full-service Vietnam Airlines direct flights from London to Hanoi or Ho Chi Minh from £574",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/",
+   "source": "Fly4Free",
+   "time": "2026-12-24T08:00:09.000Z",
+   "priceEur": 686,
+   "priceOrig": "574 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/",
+   "title": "PEAK SEASON Cheap full-service flights from Vienna to Phuket & Bangkok, Thailand from €571",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/",
+   "source": "Fly4Free",
+   "time": "2026-12-24T07:00:38.000Z",
+   "priceEur": 571,
+   "priceOrig": "571 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/",
    "title": "British Airways direct flights from London to Buenos Aires for £696",
@@ -3519,78 +3603,6 @@
    "time": "2026-12-14T13:00:09.000Z",
    "priceEur": 145,
    "priceOrig": "145 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-salzburg-e62/",
-   "title": "Break in Austria 🇦🇹 Modern 4* Veluna One Hotel Salzburg from €62/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-salzburg-e62/",
-   "source": "Fly4Free",
-   "time": "2026-12-14T11:55:47.000Z",
-   "priceEur": 62,
-   "priceOrig": "62 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-taiwan-e419/",
-   "title": "Collection of cheap full-service flights from many European cities to Taiwan from €419",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-taiwan-e419/",
-   "source": "Fly4Free",
-   "time": "2026-12-14T10:50:41.000Z",
-   "priceEur": 419,
-   "priceOrig": "419 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477-2/",
-   "title": "Excellent last-minute fares Full-service direct charter flights from several Polish cities to Zanzibar from €477",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477-2/",
-   "source": "Fly4Free",
-   "time": "2026-12-14T09:45:41.000Z",
-   "priceEur": 477,
-   "priceOrig": "477 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-oman-sri-lanka-e548/",
-   "title": "PEAK SEASON 2-in-1 flights from many European cities to Oman & Sri Lanka from €532",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-oman-sri-lanka-e548/",
-   "source": "Fly4Free",
-   "time": "2026-12-14T09:00:38.000Z",
-   "priceEur": 532,
-   "priceOrig": "532 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-e508/",
-   "title": "THAILAND'S PEAK SEASON Cheap full-service flights from Brussels to Phuket & Bangkok from €508. Open-jaw for €526",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-e508/",
-   "source": "Fly4Free",
-   "time": "2026-12-14T08:00:13.000Z",
-   "priceEur": 508,
-   "priceOrig": "508 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-p417/",
-   "title": "Full-service flights from many European cities to the Philippines from £417/€510",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-p417/",
-   "source": "Fly4Free",
-   "time": "2026-12-14T07:00:11.000Z",
-   "priceEur": 497,
-   "priceOrig": "417 GBP",
    "error": false,
    "oneway": false,
    "cabin": "economy"
