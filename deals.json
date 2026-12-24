@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:31:47.957Z",
+ "updated": "2026-12-24T01:20:06.932Z",
  "ratesDate": "2026-12-23",
  "sources": [
   {
@@ -19,6 +19,54 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/",
+   "title": "British Airways direct flights from London to Buenos Aires for £696",
+   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/",
+   "source": "Fly4Free",
+   "time": "2026-12-23T21:00:01.000Z",
+   "priceEur": 832,
+   "priceOrig": "696 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/news/emirates-and-turkish-airlines-could-launch-flights-to-peru-in-2027/",
+   "title": "Peru is getting closer: Four airlines plan new flights from Europe",
+   "link": "https://www.fly4free.com/news/emirates-and-turkish-airlines-could-launch-flights-to-peru-in-2027/",
+   "source": "Fly4Free",
+   "time": "2026-12-23T20:20:05.000Z",
+   "priceEur": null,
+   "priceOrig": null,
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e335/",
+   "title": "Cheap flights from Europe to New York & Toronto from €335",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-toronto-e335/",
+   "source": "Fly4Free",
+   "time": "2026-12-23T20:00:59.000Z",
+   "priceEur": 335,
+   "priceOrig": "335 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/23/united-san-francisco-miami-and-vice-versa-299-basic-economy-429-regular-economy-roundtrip-including-all-taxes/",
+   "title": "United: San Francisco - Miami (and vice versa). $299 (Basic Economy) / $429 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/23/united-san-francisco-miami-and-vice-versa-299-basic-economy-429-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-23T19:53:26.000Z",
+   "priceEur": 280,
+   "priceOrig": "299 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.theflightdeal.com/2026/12/23/scandinavian-air-los-angeles-trondheim-norway-590-basic-economy-690-regular-economy-roundtrip-including-all-taxes/",
    "title": "Scandinavian Air: Los Angeles - Trondheim, Norway. $590 (Basic Economy) / $690 (Regular Economy). Roundtrip, including all Taxes",
@@ -3543,42 +3591,6 @@
    "time": "2026-12-14T07:00:11.000Z",
    "priceEur": 497,
    "priceOrig": "417 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p503/",
-   "title": "Full-service flights from London to Bali, Indonesia for £503",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-p503/",
-   "source": "Fly4Free",
-   "time": "2026-12-13T21:00:53.000Z",
-   "priceEur": 600,
-   "priceOrig": "503 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-new-york-e423/",
-   "title": "Cheap non-stop flights from Paris to New York for €423",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-new-york-e423/",
-   "source": "Fly4Free",
-   "time": "2026-12-13T20:00:51.000Z",
-   "priceEur": 423,
-   "priceOrig": "423 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/12/13/korean-air-san-francisco-chiang-mai-thailand-801-roundtrip-including-all-taxes/",
-   "title": "Korean Air: San Francisco - Chiang Mai, Thailand. $801. Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/12/13/korean-air-san-francisco-chiang-mai-thailand-801-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-12-13T19:53:57.000Z",
-   "priceEur": 745,
-   "priceOrig": "801 USD",
    "error": false,
    "oneway": false,
    "cabin": "economy"
