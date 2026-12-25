@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:13:21.506Z",
+ "updated": "2026-12-25T12:03:13.152Z",
  "ratesDate": "2026-12-24",
  "sources": [
   {
@@ -19,6 +19,66 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e593/",
+   "title": "Escape to the Brazilian summer! Non-stop flights from Madrid to São Paulo for €593 return",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e593/",
+   "source": "Fly4Free",
+   "time": "2026-12-25T11:00:13.000Z",
+   "priceEur": 593,
+   "priceOrig": "593 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/",
+   "title": "Cheap direct flights from Vienna to Toronto, Canada for €487",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e487/",
+   "source": "Fly4Free",
+   "time": "2026-12-25T10:00:09.000Z",
+   "priceEur": 487,
+   "priceOrig": "487 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-bucharest-e427/",
+   "title": "Holiday in Gran Canaria for €427 p.p. Direct flights from Bucharest + 7-night stay at sea view aparthotel",
+   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-bucharest-e427/",
+   "source": "Fly4Free",
+   "time": "2026-12-25T09:00:14.000Z",
+   "priceEur": 427,
+   "priceOrig": "427 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-buenos-aires-p598/",
+   "title": "It's Argentina time 🇦🇷 Flights from London to Buenos Aires for £598",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-buenos-aires-p598/",
+   "source": "Fly4Free",
+   "time": "2026-12-25T08:00:29.000Z",
+   "priceEur": 714,
+   "priceOrig": "598 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-bali-e502/",
+   "title": "HIGH SEASON Cheap full-service flights from Frankfurt to Bali, Indonesia for €502",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-bali-e502/",
+   "source": "Fly4Free",
+   "time": "2026-12-25T07:00:14.000Z",
+   "priceEur": 502,
+   "priceOrig": "502 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.theflightdeal.com/2026/12/24/korean-air-san-francisco-angeles-philippines-816-roundtrip-including-all-taxes/",
    "title": "Korean Air: San Francisco - Angeles, Philippines. $816. Roundtrip, including all Taxes",
@@ -381,7 +441,7 @@
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/",
-   "title": "British Airways direct flights from London to Buenos Aires for £696",
+   "title": "British Airways direct flights from London to Buenos Aires, Argentina for £696",
    "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-buenos-aires-p696/",
    "source": "Fly4Free",
    "time": "2026-12-23T21:00:01.000Z",
@@ -3507,78 +3567,6 @@
    "time": "2026-12-15T13:04:15.000Z",
    "priceEur": null,
    "priceOrig": null,
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/trip-from-lisbon-to-cape-verde-and-recife-e567/",
-   "title": "Cape Verde + Brazil in one trip! Two tropical destinations from Lisbon for €567",
-   "link": "https://www.fly4free.com/flight-deals/europe/trip-from-lisbon-to-cape-verde-and-recife-e567/",
-   "source": "Fly4Free",
-   "time": "2026-12-15T12:00:46.000Z",
-   "priceEur": 567,
-   "priceOrig": "567 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/austrian-airlines-will-launch-non-stop-flights-to-perth-australia/",
-   "title": "Austrian Airlines will launch non-stop flights to Australia! Over 13,000 km in 15 hours",
-   "link": "https://www.fly4free.com/flight-deals/europe/austrian-airlines-will-launch-non-stop-flights-to-perth-australia/",
-   "source": "Fly4Free",
-   "time": "2026-12-15T10:20:33.000Z",
-   "priceEur": null,
-   "priceOrig": null,
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-asia-e496-2/",
-   "title": "Cheap flights from Vienna to many Asian destinations from €496",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-asia-e496-2/",
-   "source": "Fly4Free",
-   "time": "2026-12-15T10:02:12.000Z",
-   "priceEur": 496,
-   "priceOrig": "496 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-riga-and-vilnius-to-singapore-e536/",
-   "title": "Off to South East Asia Flights from the Baltic countries to Singapore from €536",
-   "link": "https://www.fly4free.com/flight-deals/europe/klm-flights-from-riga-and-vilnius-to-singapore-e536/",
-   "source": "Fly4Free",
-   "time": "2026-12-15T09:04:52.000Z",
-   "priceEur": 536,
-   "priceOrig": "536 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-sri-lanka-e535/",
-   "title": "Tropical escape to Sri Lanka Flights from Prague to Colombo for €535",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-sri-lanka-e535/",
-   "source": "Fly4Free",
-   "time": "2026-12-15T08:07:06.000Z",
-   "priceEur": 535,
-   "priceOrig": "535 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-the-philippines-e559/",
-   "title": "HIGH SEASON Full-service flights from Budapest to the Philippines for €559",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-the-philippines-e559/",
-   "source": "Fly4Free",
-   "time": "2026-12-15T07:02:56.000Z",
-   "priceEur": 559,
-   "priceOrig": "559 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
