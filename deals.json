@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:28:56.722Z",
+ "updated": "2026-12-25T01:13:21.506Z",
  "ratesDate": "2026-12-24",
  "sources": [
   {
@@ -19,6 +19,18 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.theflightdeal.com/2026/12/24/korean-air-san-francisco-angeles-philippines-816-roundtrip-including-all-taxes/",
+   "title": "Korean Air: San Francisco - Angeles, Philippines. $816. Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/24/korean-air-san-francisco-angeles-philippines-816-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-24T19:53:37.000Z",
+   "priceEur": 763,
+   "priceOrig": "816 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.theflightdeal.com/2026/12/24/delta-los-angeles-west-palm-beach-florida-and-vice-versa-240-basic-economy-350-regular-economy-roundtrip-including-all-taxes/",
    "title": "Delta: Los Angeles - West Palm Beach, Florida (and vice versa). $240 (Basic Economy) / $350 (Regular Economy). Roundtrip, including all Taxes",
@@ -3567,42 +3579,6 @@
    "time": "2026-12-15T07:02:56.000Z",
    "priceEur": 559,
    "priceOrig": "559 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cancun-e564/",
-   "title": "First minute direct flights from Amsterdam to Cancun, Mexico for €564",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cancun-e564/",
-   "source": "Fly4Free",
-   "time": "2026-12-14T21:00:41.000Z",
-   "priceEur": 564,
-   "priceOrig": "564 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-malaysia-e476/",
-   "title": "Excellent High Season deal! Cheap full-service flights from Brussels to Thailand & Malaysia from €476",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-malaysia-e476/",
-   "source": "Fly4Free",
-   "time": "2026-12-14T20:00:18.000Z",
-   "priceEur": 476,
-   "priceOrig": "476 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/12/14/cathay-pacific-san-francisco-koh-samui-thailand-816-roundtrip-including-all-taxes/",
-   "title": "Cathay Pacific: San Francisco - Koh Samui, Thailand. $816. Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/12/14/cathay-pacific-san-francisco-koh-samui-thailand-816-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-12-14T19:53:39.000Z",
-   "priceEur": 762,
-   "priceOrig": "816 USD",
    "error": false,
    "oneway": false,
    "cabin": "economy"
