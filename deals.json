@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:02:50.239Z",
+ "updated": "2026-12-26T11:34:51.270Z",
  "ratesDate": "2026-12-24",
  "sources": [
   {
@@ -19,6 +19,66 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-bangkok-e538/",
+   "title": "THAILAND'S HIGH SEASON Full-service flights from many European cities to Bangkok from €538",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-bangkok-e538/",
+   "source": "Fly4Free",
+   "time": "2026-12-26T11:00:01.000Z",
+   "priceEur": 538,
+   "priceOrig": "538 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-amsterdam-to-nova-scotia-e423-2/",
+   "title": "Non-stop flights from Amsterdam to Nova Scotia, Canada for €436",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-amsterdam-to-nova-scotia-e423-2/",
+   "source": "Fly4Free",
+   "time": "2026-12-26T10:00:44.000Z",
+   "priceEur": 436,
+   "priceOrig": "436 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/ryanair-mega-sale-2027/",
+   "title": "Ryanair Mega Sale 2027 20 millions seats to many destinations for €15 one-way",
+   "link": "https://www.fly4free.com/flight-deals/europe/ryanair-mega-sale-2027/",
+   "source": "Fly4Free",
+   "time": "2026-12-26T09:30:44.000Z",
+   "priceEur": 15,
+   "priceOrig": "15 EUR",
+   "error": false,
+   "oneway": true,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hanoi-e559/",
+   "title": "Discover Vietnam 🇻🇳 Flights from Prague to Hanoi for €559",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hanoi-e559/",
+   "source": "Fly4Free",
+   "time": "2026-12-26T09:00:15.000Z",
+   "priceEur": 559,
+   "priceOrig": "559 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/",
+   "title": "Cheap full-service flights from Vienna to Bangkok, Thailand from €478",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-bangkok-e478/",
+   "source": "Fly4Free",
+   "time": "2026-12-26T08:00:05.000Z",
+   "priceEur": 478,
+   "priceOrig": "478 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/5-star-movenpick-dubai/",
    "title": "Five-star luxury in Dubai! Upscale stay at a prestigious Mövenpick hotel with a rooftop bar & pool for €66/double",
@@ -3510,66 +3570,6 @@
    "error": false,
    "oneway": false,
    "cabin": "premium"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/cheap-boutique-hotel-edinburgh/",
-   "title": "Boutique Edinburgh stay with Victorian character and stylish interiors for €66/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/cheap-boutique-hotel-edinburgh/",
-   "source": "Fly4Free",
-   "time": "2026-12-16T11:00:49.000Z",
-   "priceEur": 66,
-   "priceOrig": "66 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p417/",
-   "title": "Fare cut Cheap full-service direct flights from London to Chongqing, China for £417",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p417/",
-   "source": "Fly4Free",
-   "time": "2026-12-16T10:06:11.000Z",
-   "priceEur": 499,
-   "priceOrig": "417 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/",
-   "title": "Holiday in Fuerteventura for €365 p.p. Direct flights from Warsaw + 7-night stay at well-rated aparthotel",
-   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-fuerteventura-from-warsaw-e362/",
-   "source": "Fly4Free",
-   "time": "2026-12-16T09:12:01.000Z",
-   "priceEur": 365,
-   "priceOrig": "365 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-e399/",
-   "title": "Cheap flights from many European cities to New York from €363",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-new-york-e399/",
-   "source": "Fly4Free",
-   "time": "2026-12-16T08:15:01.000Z",
-   "priceEur": 363,
-   "priceOrig": "363 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-malaysia-e624/",
-   "title": "HIGH SEASON Full-service Lufthansa direct flights from Frankfurt to Malaysia for €624",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-malaysia-e624/",
-   "source": "Fly4Free",
-   "time": "2026-12-16T07:21:35.000Z",
-   "priceEur": 624,
-   "priceOrig": "624 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
   }
  ]
 }
