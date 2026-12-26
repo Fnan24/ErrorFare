@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:15:44.272Z",
+ "updated": "2026-12-26T01:02:50.239Z",
  "ratesDate": "2026-12-24",
  "sources": [
   {
@@ -19,6 +19,78 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/5-star-movenpick-dubai/",
+   "title": "Five-star luxury in Dubai! Upscale stay at a prestigious Mövenpick hotel with a rooftop bar & pool for €66/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/5-star-movenpick-dubai/",
+   "source": "Fly4Free",
+   "time": "2026-12-25T21:00:07.000Z",
+   "priceEur": 66,
+   "priceOrig": "66 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/seychelles-and-africa-in-one-trip/",
+   "title": "From tropical paradise to African safaris! Seychelles + South Africa in one unforgettable trip from Milan from €810 with Etihad",
+   "link": "https://www.fly4free.com/flight-deals/europe/seychelles-and-africa-in-one-trip/",
+   "source": "Fly4Free",
+   "time": "2026-12-25T20:00:45.000Z",
+   "priceEur": 810,
+   "priceOrig": "810 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/25/american-san-francisco-key-west-florida-and-vice-versa-360-basic-economy-490-regular-economy-roundtrip-including-all-taxes/",
+   "title": "American: San Francisco - Key West, Florida (and vice versa). $360 (Basic Economy) / $490 (Regular Economy). Roundtrip, including all Taxes.",
+   "link": "https://www.theflightdeal.com/2026/12/25/american-san-francisco-key-west-florida-and-vice-versa-360-basic-economy-490-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-25T19:53:10.000Z",
+   "priceEur": 337,
+   "priceOrig": "360 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/25/korean-air-los-angeles-xian-china-830-roundtrip-including-all-taxes/",
+   "title": "Korean Air: Los Angeles - Xi'an, China. $830. Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/25/korean-air-los-angeles-xian-china-830-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-25T19:28:50.000Z",
+   "priceEur": 776,
+   "priceOrig": "830 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/25/icelandair-portland-zurich-switzerland-580-basic-economy-720-regular-economy-roundtrip-including-all-taxes/",
+   "title": "Icelandair: Portland - Zurich, Switzerland. $580 (Basic Economy) / $720 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/25/icelandair-portland-zurich-switzerland-580-basic-economy-720-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-25T19:23:23.000Z",
+   "priceEur": 542,
+   "priceOrig": "580 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.theflightdeal.com/2026/12/25/united-phoenix-manila-philippines-787-basic-economy-1027-regular-economy-roundtrip-including-all-taxes/",
+   "title": "United: Phoenix - Manila, Philippines. $787 (Basic Economy) / $1,027 (Regular Economy). Roundtrip, including all Taxes",
+   "link": "https://www.theflightdeal.com/2026/12/25/united-phoenix-manila-philippines-787-basic-economy-1027-regular-economy-roundtrip-including-all-taxes/",
+   "source": "The Flight Deal",
+   "time": "2026-12-25T19:18:23.000Z",
+   "priceEur": 736,
+   "priceOrig": "787 USD",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.theflightdeal.com/2026/12/25/american-new-york-monterey-california-and-vice-versa-294-basic-economy-424-regular-economy-roundtrip-including-all-taxes/",
    "title": "American: New York - Monterey, California (and vice versa). $294 (Basic Economy) / $424 (Regular Economy). Roundtrip, including all Taxes",
@@ -3495,78 +3567,6 @@
    "time": "2026-12-16T07:21:35.000Z",
    "priceEur": 624,
    "priceOrig": "624 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-spa-hotel-in-malta-e36/",
-   "title": "4-star Malta stay with infinity pool, spa & panoramic Mellieħa views for €36/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-spa-hotel-in-malta-e36/",
-   "source": "Fly4Free",
-   "time": "2026-12-15T21:00:37.000Z",
-   "priceEur": 36,
-   "priceOrig": "36 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-bangkok-e454/",
-   "title": "🇹🇭 Cheap full-service flights from Dublin to Bangkok, Thailand for €454",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-bangkok-e454/",
-   "source": "Fly4Free",
-   "time": "2026-12-15T20:00:56.000Z",
-   "priceEur": 454,
-   "priceOrig": "454 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/12/15/singapore-air-san-francisco-bangkok-thailand-755-roundtrip-including-all-taxes/",
-   "title": "Singapore Air: San Francisco - Bangkok, Thailand. $755. Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/12/15/singapore-air-san-francisco-bangkok-thailand-755-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-12-15T19:53:45.000Z",
-   "priceEur": 705,
-   "priceOrig": "755 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/12/15/scandinavian-airlines-los-angeles-gothenburg-sweden-540-basic-economy-640-regular-economy-roundtrip-including-all-taxes/",
-   "title": "Scandinavian Airlines: Los Angeles - Gothenburg, Sweden. $540 (Basic Economy) / $640 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/12/15/scandinavian-airlines-los-angeles-gothenburg-sweden-540-basic-economy-640-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-12-15T19:28:41.000Z",
-   "priceEur": 504,
-   "priceOrig": "540 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/12/15/klm-royal-dutch-portland-vilnius-lithuania-613-basic-economy-873-regular-economy-roundtrip-including-all-taxes/",
-   "title": "KLM Royal Dutch: Portland - Vilnius, Lithuania. $613 (Basic Economy) / $873 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/12/15/klm-royal-dutch-portland-vilnius-lithuania-613-basic-economy-873-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-12-15T19:23:25.000Z",
-   "priceEur": 573,
-   "priceOrig": "613 USD",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.theflightdeal.com/2026/12/15/united-phoenix-manila-philippines-854-basic-economy-1094-regular-economy-roundtrip-including-all-taxes/",
-   "title": "United: Phoenix - Manila, Philippines. $854 (Basic Economy) / $1,094 (Regular Economy). Roundtrip, including all Taxes",
-   "link": "https://www.theflightdeal.com/2026/12/15/united-phoenix-manila-philippines-854-basic-economy-1094-regular-economy-roundtrip-including-all-taxes/",
-   "source": "The Flight Deal",
-   "time": "2026-12-15T19:18:23.000Z",
-   "priceEur": 798,
-   "priceOrig": "854 USD",
    "error": false,
    "oneway": false,
    "cabin": "economy"
