@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:33:47.840Z",
+ "updated": "2026-12-27T11:41:50.798Z",
  "ratesDate": "2026-12-24",
  "sources": [
   {
@@ -19,6 +19,54 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-warsaw-to-the-philippines-e577/",
+   "title": "Etihad Airways flights from Warsaw to the Philippines for €577",
+   "link": "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-warsaw-to-the-philippines-e577/",
+   "source": "Fly4Free",
+   "time": "2026-12-27T11:00:47.000Z",
+   "priceEur": 577,
+   "priceOrig": "577 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-and-beijing-e506/",
+   "title": "2-in-1 trip from Bucharest to Istanbul and Beijing, China for €506",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-and-beijing-e506/",
+   "source": "Fly4Free",
+   "time": "2026-12-27T10:00:26.000Z",
+   "priceEur": 506,
+   "priceOrig": "506 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-czechia-spain-to-new-york-e363/",
+   "title": "Cheap flights from Czechia & Spain to New York from €363",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-czechia-spain-to-new-york-e363/",
+   "source": "Fly4Free",
+   "time": "2026-12-27T09:00:42.000Z",
+   "priceEur": 363,
+   "priceOrig": "363 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-indonesia-p367-2/",
+   "title": "Cheap full-service Hainan Airlines flights from London to Malaysia & Indonesia from £367",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-indonesia-p367-2/",
+   "source": "Fly4Free",
+   "time": "2026-12-27T08:00:11.000Z",
+   "priceEur": 438,
+   "priceOrig": "367 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-st-kitts-and-nevis-p449/",
    "title": "HIGH SEASON Cheap British Airways flights from London to mega exotic St. Kitts and Nevis for £449",
@@ -3531,66 +3579,6 @@
    "time": "2026-12-17T11:55:15.000Z",
    "priceEur": 63,
    "priceOrig": "63 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/",
-   "title": "Tropical Xmas in Kenya Full-service direct charter flights from Warsaw to Mombasa for €331",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/",
-   "source": "Fly4Free",
-   "time": "2026-12-17T10:50:18.000Z",
-   "priceEur": 331,
-   "priceOrig": "331 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/",
-   "title": "Full-service flights from Budapest & Warsaw to Macau 🇲🇴 from €514",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/",
-   "source": "Fly4Free",
-   "time": "2026-12-17T10:00:07.000Z",
-   "priceEur": 514,
-   "priceOrig": "514 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/",
-   "title": "Turkish Airlines flights from many European cities to Bangkok, Thailand from €518",
-   "link": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/",
-   "source": "Fly4Free",
-   "time": "2026-12-17T09:00:14.000Z",
-   "priceEur": 518,
-   "priceOrig": "518 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/",
-   "title": "Holiday in Bali, Indonesia for €693 p.p. Flights from Vienna + 9-night stay at well-rated 4* hotel",
-   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/",
-   "source": "Fly4Free",
-   "time": "2026-12-17T08:00:40.000Z",
-   "priceEur": 693,
-   "priceOrig": "693 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/",
-   "title": "HIGH SEASON Full-service flights from Amsterdam to Bangkok & Phuket, Thailand from €548",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/",
-   "source": "Fly4Free",
-   "time": "2026-12-17T07:00:58.000Z",
-   "priceEur": 548,
-   "priceOrig": "548 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
