@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:53:34.323Z",
+ "updated": "2026-12-28T14:03:30.592Z",
  "ratesDate": "2026-12-24",
  "sources": [
   {
@@ -19,6 +19,78 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/transatlantic-cruise-from-argentina-to-barcelona/",
+   "title": "Three continents in one spectacular voyage! 21-day transatlantic cruise from Buenos Aires to Barcelona from €1030 per person",
+   "link": "https://www.fly4free.com/flight-deals/europe/transatlantic-cruise-from-argentina-to-barcelona/",
+   "source": "Fly4Free",
+   "time": "2026-12-28T12:30:00.000Z",
+   "priceEur": 1030,
+   "priceOrig": "1030 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/4-star-radisson-hotel-in-oslo/",
+   "title": "Super stylish 4* Radisson Red hotel in Oslo, Norway 🇳🇴 for €94/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/4-star-radisson-hotel-in-oslo/",
+   "source": "Fly4Free",
+   "time": "2026-12-28T11:00:53.000Z",
+   "priceEur": 94,
+   "priceOrig": "94 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-european-cities-to-south-east-asia-e455/",
+   "title": "GREAT SALE Cheap full-service flights from many European cities to South East Asia from €455",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-european-cities-to-south-east-asia-e455/",
+   "source": "Fly4Free",
+   "time": "2026-12-28T10:00:30.000Z",
+   "priceEur": 455,
+   "priceOrig": "455 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-enfidha-hammamet-p41/",
+   "title": "Cheap non-stop flights from many UK cities to Enfidha - Hammamet, Tunisia from £41",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-enfidha-hammamet-p41/",
+   "source": "Fly4Free",
+   "time": "2026-12-28T09:00:28.000Z",
+   "priceEur": 49,
+   "priceOrig": "41 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-europe-e775/",
+   "title": "Holiday in Zanzibar from €775 p.p. Flights from many European cities + car hire + 9-night B&B stay at beachfront hotel",
+   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-europe-e775/",
+   "source": "Fly4Free",
+   "time": "2026-12-28T08:00:47.000Z",
+   "priceEur": 775,
+   "priceOrig": "775 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-sao-paulo-e553-2/",
+   "title": "BRAZILIAN SUMMER Non-stop flights from Brussels to Sao Paulo, for €553",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-sao-paulo-e553-2/",
+   "source": "Fly4Free",
+   "time": "2026-12-28T07:00:48.000Z",
+   "priceEur": 553,
+   "priceOrig": "553 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-mauritius-p570/",
    "title": "BEST SEASON British Airways direct flights from London to exotic Mauritius for £570",
@@ -3510,90 +3582,6 @@
    "error": false,
    "oneway": false,
    "cabin": "premium"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-to-bangkok-from-vienna/",
-   "title": "DON'T MISS Open-jaw full-service flights from Vienna to Bangkok, Thailand from €385",
-   "link": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-to-bangkok-from-vienna/",
-   "source": "Fly4Free",
-   "time": "2026-12-18T13:22:20.000Z",
-   "priceEur": 385,
-   "priceOrig": "385 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e462/",
-   "title": "A completely different Mexico! Baja California from Europe from €462 return",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e462/",
-   "source": "Fly4Free",
-   "time": "2026-12-18T13:00:58.000Z",
-   "priceEur": 462,
-   "priceOrig": "462 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-stylish-hotel-in-lisbon-e81/",
-   "title": "‍ 4-star Lisbon stay with seriously bold interiors — from just €81/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-stylish-hotel-in-lisbon-e81/",
-   "source": "Fly4Free",
-   "time": "2026-12-18T11:30:57.000Z",
-   "priceEur": 81,
-   "priceOrig": "81 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-prague-e381/",
-   "title": "Red Sea escape Holiday in Hurghada, Egypt for €381 p.p: Flights from Prague + 7-night All Inclusive stay at well-rated 4* resort",
-   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-prague-e381/",
-   "source": "Fly4Free",
-   "time": "2026-12-18T10:25:18.000Z",
-   "priceEur": 381,
-   "priceOrig": "381 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/",
-   "title": "Winter escape to Cape Verde Cheap direct flights from Brussels to the island of Boa Vista for €283",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/",
-   "source": "Fly4Free",
-   "time": "2026-12-18T09:30:06.000Z",
-   "priceEur": 283,
-   "priceOrig": "283 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/",
-   "title": "HIGH SEASON Flights from several European cities to Sri Lanka from €536",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/",
-   "source": "Fly4Free",
-   "time": "2026-12-18T08:35:46.000Z",
-   "priceEur": 536,
-   "priceOrig": "536 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/",
-   "title": "Full-service flights from Paris to Bali, Indonesia for €576",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/",
-   "source": "Fly4Free",
-   "time": "2026-12-18T07:42:41.000Z",
-   "priceEur": 576,
-   "priceOrig": "576 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
   }
  ]
 }
