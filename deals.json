@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:57:23.150Z",
+ "updated": "2026-12-29T13:26:27.927Z",
  "ratesDate": "2026-12-28",
  "sources": [
   {
@@ -19,6 +19,102 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/prague-to-shanghai-non-stop-chinese-airline-could-return-in-2027/",
+   "title": "Prague to Shanghai non-stop: Chinese airline could return in 2027",
+   "link": "https://www.fly4free.com/flight-deals/europe/prague-to-shanghai-non-stop-chinese-airline-could-return-in-2027/",
+   "source": "Fly4Free",
+   "time": "2026-12-29T13:19:19.000Z",
+   "priceEur": null,
+   "priceOrig": null,
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e475/",
+   "title": "Sale to South East Asia Cheap full-service flights from Budapest to many destinations from €475",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e475/",
+   "source": "Fly4Free",
+   "time": "2026-12-29T13:00:56.000Z",
+   "priceEur": 475,
+   "priceOrig": "475 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-venice-e70/",
+   "title": "Venice escape! Well-rated and central Hotel Tiziano for €70/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-venice-e70/",
+   "source": "Fly4Free",
+   "time": "2026-12-29T12:00:43.000Z",
+   "priceEur": 70,
+   "priceOrig": "70 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-jamaica-p433-2/",
+   "title": "PEAK SEASON Cheap direct flights from the UK to Jamaica from £433",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-jamaica-p433-2/",
+   "source": "Fly4Free",
+   "time": "2026-12-29T11:00:08.000Z",
+   "priceEur": 518,
+   "priceOrig": "433 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/",
+   "title": "HIGH SEASON Cheap full-service flights from Budapest to Vietnam from €475",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-vietnam-e475/",
+   "source": "Fly4Free",
+   "time": "2026-12-29T10:00:12.000Z",
+   "priceEur": 475,
+   "priceOrig": "475 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-and-south-america-e440-2/",
+   "title": "INCREDIBLE DEAL! Cheap open-jaw flights from many European cities to the Caribbean and South America from €440",
+   "link": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-and-south-america-e440-2/",
+   "source": "Fly4Free",
+   "time": "2026-12-29T09:00:52.000Z",
+   "priceEur": 440,
+   "priceOrig": "440 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-seattle-e348/",
+   "title": "SUMMER Cheap flights from Germany to Seattle from €348",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-seattle-e348/",
+   "source": "Fly4Free",
+   "time": "2026-12-29T08:00:44.000Z",
+   "priceEur": 348,
+   "priceOrig": "348 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-luxembourg-to-south-east-asia-e516/",
+   "title": "Good deal from Luxembourg! High Season Etihad Airways flights to South East Asia from €516",
+   "link": "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-luxembourg-to-south-east-asia-e516/",
+   "source": "Fly4Free",
+   "time": "2026-12-29T07:00:05.000Z",
+   "priceEur": 516,
+   "priceOrig": "516 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-bali-with-stopover/",
    "title": "PRICE DROP! Cheap full-service flights from London to Bali from £423 with stopover in Guangzhou",
@@ -3507,78 +3603,6 @@
    "time": "2026-12-19T14:00:49.000Z",
    "priceEur": 484,
    "priceOrig": "484 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-london-e71/",
-   "title": "London city break 🇬🇧 Cheap stay at the well-rated hotel in Canary Wharf for €71/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/cheap-hotel-in-london-e71/",
-   "source": "Fly4Free",
-   "time": "2026-12-19T13:00:27.000Z",
-   "priceEur": 71,
-   "priceOrig": "71 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-cambodia-e469/",
-   "title": "HIGH SEASON Cheap full-service flights from Italy to Cambodia from €469",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-cambodia-e469/",
-   "source": "Fly4Free",
-   "time": "2026-12-19T12:00:17.000Z",
-   "priceEur": 469,
-   "priceOrig": "469 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-cape-verde-and-recife-e575/",
-   "title": "Exotic combination of flights 2-in-1 flights from many European cities to Cape Verde & Recife, Brazil from €575",
-   "link": "https://www.fly4free.com/flight-deals/europe/trip-from-europe-to-cape-verde-and-recife-e575/",
-   "source": "Fly4Free",
-   "time": "2026-12-19T11:00:10.000Z",
-   "priceEur": 575,
-   "priceOrig": "575 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578/",
-   "title": "PEAK SEASON Non-stop flights from Frankfurt to exotic Maldives for €578",
-   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578/",
-   "source": "Fly4Free",
-   "time": "2026-12-19T10:00:56.000Z",
-   "priceEur": 578,
-   "priceOrig": "578 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/emirates-flights-from-europe-to-south-east-asia-e547/",
-   "title": "Emirates deal Full-service flights from many European cities to South East Asia from €547",
-   "link": "https://www.fly4free.com/flight-deals/europe/emirates-flights-from-europe-to-south-east-asia-e547/",
-   "source": "Fly4Free",
-   "time": "2026-12-19T09:00:37.000Z",
-   "priceEur": 547,
-   "priceOrig": "547 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e307/",
-   "title": "Price drop for your tropical Xmas in Kenya Full-service direct charter flights from Warsaw to Mombasa for €307",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e307/",
-   "source": "Fly4Free",
-   "time": "2026-12-19T08:00:08.000Z",
-   "priceEur": 307,
-   "priceOrig": "307 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
