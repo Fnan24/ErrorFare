@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:40:03.504Z",
+ "updated": "2026-12-30T12:43:10.552Z",
  "ratesDate": "2026-12-29",
  "sources": [
   {
@@ -19,6 +19,66 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/leonardo-hotel-zurich-134/",
+   "title": "Switzerland getaway 🇨🇭 Stylish stay at recently renovated 4* Leonardo boutique hotel in Zurich from €134/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/leonardo-hotel-zurich-134/",
+   "source": "Fly4Free",
+   "time": "2026-12-30T11:00:01.000Z",
+   "priceEur": 134,
+   "priceOrig": "134 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/",
+   "title": "Deal alert! Cheap full-service flights from London to Beijing, China for £360",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/",
+   "source": "Fly4Free",
+   "time": "2026-12-30T10:00:19.000Z",
+   "priceEur": 432,
+   "priceOrig": "360 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e497/",
+   "title": "HIGH SEASON Cheap non-stop flights from Dusseldorf to Curaçao for €497",
+   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e497/",
+   "source": "Fly4Free",
+   "time": "2026-12-30T09:03:29.000Z",
+   "priceEur": 497,
+   "priceOrig": "497 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-orlando-p372/",
+   "title": "Winter escape in Florida Cheap direct flights from Manchester to Orlando for £372",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-orlando-p372/",
+   "source": "Fly4Free",
+   "time": "2026-12-30T08:06:56.000Z",
+   "priceEur": 446,
+   "priceOrig": "372 GBP",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e343/",
+   "title": "Bargain fares! Cheap non-stop flights from Paris to Montreal, Canada for €343",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e343/",
+   "source": "Fly4Free",
+   "time": "2026-12-30T07:10:32.000Z",
+   "priceEur": 343,
+   "priceOrig": "343 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-hainan-p483/",
    "title": "Full-service direct flights from London to the tropical island of Hainan, China for £483",
@@ -3555,66 +3615,6 @@
    "time": "2026-12-20T13:00:45.000Z",
    "priceEur": 515,
    "priceOrig": "515 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/",
-   "title": "B&B stay at the luxurious 5 Hilton Prague Atrium for €70/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/",
-   "source": "Fly4Free",
-   "time": "2026-12-20T12:00:41.000Z",
-   "priceEur": 70,
-   "priceOrig": "70 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-cambodia-e528/",
-   "title": "HIGH SEASON Cheap full-service flights from Frankfurt to Cambodia for €528",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-cambodia-e528/",
-   "source": "Fly4Free",
-   "time": "2026-12-20T11:00:41.000Z",
-   "priceEur": 528,
-   "priceOrig": "528 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
-   "title": "Full-service direct flights from Amsterdam to Mumbai, India from €491",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
-   "source": "Fly4Free",
-   "time": "2026-12-20T10:00:51.000Z",
-   "priceEur": 491,
-   "priceOrig": "491 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/",
-   "title": "Full-service flights from many European cities to Sri Lanka from £480/€529",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/",
-   "source": "Fly4Free",
-   "time": "2026-12-20T09:00:47.000Z",
-   "priceEur": 574,
-   "priceOrig": "480 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/",
-   "title": "HIGH SEASON Full-service flights from Paris to Bangkok, Thailand for €570",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/",
-   "source": "Fly4Free",
-   "time": "2026-12-20T08:00:14.000Z",
-   "priceEur": 570,
-   "priceOrig": "570 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
