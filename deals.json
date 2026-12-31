@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:10:17.012Z",
+ "updated": "2026-12-31T01:37:09.786Z",
  "ratesDate": "2026-12-30",
  "sources": [
   {
@@ -20,8 +20,20 @@
  ],
  "deals": [
   {
+   "id": "https://www.fly4free.com/flight-deals/europe/cheap-hotel-genova-italy/",
+   "title": "Cheap Historic hotel in the heart of Genoa from €51/double",
+   "link": "https://www.fly4free.com/flight-deals/europe/cheap-hotel-genova-italy/",
+   "source": "Fly4Free",
+   "time": "2026-12-30T21:00:31.000Z",
+   "priceEur": 51,
+   "priceOrig": "51 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
    "id": "https://www.fly4free.com/flight-deals/europe/fiji-australia-hawaii-from-europe-e1508/",
-   "title": "From Arabian deserts to South Pacific paradise! Round-the-world adventure from Poland, Germany, or France to the UAE, Australia, Fiji & Hawaii from €1508",
+   "title": "From Arabian deserts to South Pacific paradise! Round-the-world adventure from Poland, Germany, or France to UAE, Australia, Fiji & Hawaii from €1508",
    "link": "https://www.fly4free.com/flight-deals/europe/fiji-australia-hawaii-from-europe-e1508/",
    "source": "Fly4Free",
    "time": "2026-12-30T20:00:57.000Z",
@@ -3591,18 +3603,6 @@
    "time": "2026-12-21T07:00:43.000Z",
    "priceEur": 562,
    "priceOrig": "562 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-london-to-saint-lucia-p527/",
-   "title": "BEST SEASON British Airways direct flights from London to exotic Saint Lucia for £527",
-   "link": "https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-london-to-saint-lucia-p527/",
-   "source": "Fly4Free",
-   "time": "2026-12-20T21:00:55.000Z",
-   "priceEur": 630,
-   "priceOrig": "527 GBP",
    "error": false,
    "oneway": false,
    "cabin": "economy"
