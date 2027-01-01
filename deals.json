@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:51:39.386Z",
+ "updated": "2027-01-01T13:31:11.061Z",
  "ratesDate": "2026-12-31",
  "sources": [
   {
@@ -19,6 +19,54 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/",
+   "title": "Cheap flights from Athens to the exotic island of Goa, India from €407",
+   "link": "https://www.fly4free.com/flight-deals/europe/cheap-flights-to-goa/",
+   "source": "Fly4Free",
+   "time": "2027-01-01T12:30:33.000Z",
+   "priceEur": 407,
+   "priceOrig": "407 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/14-day-transatlantic-cruise-from-guadeloupe-to-barcelona-msc/",
+   "title": "From the Caribbean to Europe! 14-day transatlantic cruise aboard the spectacular MSC World Europa for just €654 p.p",
+   "link": "https://www.fly4free.com/flight-deals/europe/14-day-transatlantic-cruise-from-guadeloupe-to-barcelona-msc/",
+   "source": "Fly4Free",
+   "time": "2027-01-01T11:00:16.000Z",
+   "priceEur": 654,
+   "priceOrig": "654 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/",
+   "title": "Cheap holiday in Phuket, Thailand for €603 p.p. Flights from Prague + 10-night stay at well-rated 4* hotel",
+   "link": "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e603/",
+   "source": "Fly4Free",
+   "time": "2027-01-01T10:00:22.000Z",
+   "priceEur": 603,
+   "priceOrig": "603 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hong-kong-e496/",
+   "title": "Finnair flights from many European cities to Hong Kong from €496",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-hong-kong-e496/",
+   "source": "Fly4Free",
+   "time": "2027-01-01T09:00:40.000Z",
+   "priceEur": 496,
+   "priceOrig": "496 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/where-to-travel-in-2027-%f0%9f%8c%8e-where-to-save-and-where-to-splurge/",
    "title": "Where to travel in 2027 Where to save and where to splurge",
@@ -3519,78 +3567,6 @@
    "time": "2026-12-22T14:00:17.000Z",
    "priceEur": 325,
    "priceOrig": "325 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/business-class-london-bangkok/",
-   "title": "Amazing business class deal! Gulf Air flights from London to Bangkok, Thailand for £1375",
-   "link": "https://www.fly4free.com/flight-deals/europe/business-class-london-bangkok/",
-   "source": "Fly4Free",
-   "time": "2026-12-22T12:15:24.000Z",
-   "priceEur": 1642,
-   "priceOrig": "1375 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "premium"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/cheap-5-star-hotel-in-paris/",
-   "title": "5-star boutique Paris stay with private pool & gorgeous retro interiors — from €196/night",
-   "link": "https://www.fly4free.com/flight-deals/europe/cheap-5-star-hotel-in-paris/",
-   "source": "Fly4Free",
-   "time": "2026-12-22T11:00:06.000Z",
-   "priceEur": 196,
-   "priceOrig": "196 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/",
-   "title": "Australian Summer Cheap full-service flights from Italy to Sydney from €665",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-australia-e665/",
-   "source": "Fly4Free",
-   "time": "2026-12-22T10:03:25.000Z",
-   "priceEur": 665,
-   "priceOrig": "665 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-berlin-to-kuuasamo-e105/",
-   "title": "Aurora hunting and skiing in Finland! Cheap direct flights from Berlin to Kuuasamo for €105",
-   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-berlin-to-kuuasamo-e105/",
-   "source": "Fly4Free",
-   "time": "2026-12-22T09:06:25.000Z",
-   "priceEur": 105,
-   "priceOrig": "105 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vilnius-to-bali-e679/",
-   "title": "KLM flights from the Baltic countries to Bali, Indonesia from €667",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-vilnius-to-bali-e679/",
-   "source": "Fly4Free",
-   "time": "2026-12-22T08:09:36.000Z",
-   "priceEur": 667,
-   "priceOrig": "667 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/",
-   "title": "HIGH SEASON Cheap full-service flights from Amsterdam to Malaysia & Thailand from €515",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-kuala-lumpur-e515/",
-   "source": "Fly4Free",
-   "time": "2026-12-22T07:12:38.000Z",
-   "priceEur": 515,
-   "priceOrig": "515 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
