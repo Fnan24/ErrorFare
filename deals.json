@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:38:58.846Z",
+ "updated": "2027-01-02T12:03:21.901Z",
  "ratesDate": "2026-12-31",
  "sources": [
   {
@@ -19,6 +19,54 @@
   }
  ],
  "deals": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-asia-e448/",
+   "title": "GREAT SALE Cheap flights from Athens to many Asian destinations from €448",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-athens-to-asia-e448/",
+   "source": "Fly4Free",
+   "time": "2027-01-02T11:00:57.000Z",
+   "priceEur": 448,
+   "priceOrig": "448 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-australia-e655/",
+   "title": "Cheap full-service flights from Amsterdam to Melbourne & Sydney, Australia from €655. Open-jaw for €667",
+   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-australia-e655/",
+   "source": "Fly4Free",
+   "time": "2027-01-02T10:00:10.000Z",
+   "priceEur": 655,
+   "priceOrig": "655 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/air-france-flights-from-italy-to-fortaleza-e509/",
+   "title": "BRAZILIAN SUMMER 🇧🇷 Air France flights from Italy to Fortaleza from €509",
+   "link": "https://www.fly4free.com/flight-deals/europe/air-france-flights-from-italy-to-fortaleza-e509/",
+   "source": "Fly4Free",
+   "time": "2027-01-02T09:00:26.000Z",
+   "priceEur": 509,
+   "priceOrig": "509 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578-2/",
+   "title": "PEAK SEASON Non-stop flights from Frankfurt to exotic Maldives for €578",
+   "link": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-frankfurt-to-the-maldives-e578-2/",
+   "source": "Fly4Free",
+   "time": "2027-01-02T08:00:08.000Z",
+   "priceEur": 578,
+   "priceOrig": "578 EUR",
+   "error": false,
+   "oneway": false,
+   "cabin": "economy"
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/boutique-hotel-geneva/",
    "title": "🇨🇭 Stylish Geneva getaway! Contemporary boutique hotel with sauna & excellent location from €123/double",
@@ -405,12 +453,12 @@
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-phu-quoc-p477/",
-   "title": "PEAK SEASON Full-service flights from London to the Vietnamese island of Phu Quoc for £477",
+   "title": "PEAK SEASON Full-service flights from London to the Vietnamese island of Phu Quoc for £439",
    "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-phu-quoc-p477/",
    "source": "Fly4Free",
    "time": "2026-12-31T19:00:48.000Z",
-   "priceEur": 573,
-   "priceOrig": "477 GBP",
+   "priceEur": 527,
+   "priceOrig": "439 GBP",
    "error": false,
    "oneway": false,
    "cabin": "economy"
@@ -3507,78 +3555,6 @@
    "time": "2026-12-23T13:00:52.000Z",
    "priceEur": 509,
    "priceOrig": "426 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69-2/",
-   "title": "Venice escape! Well-rated and central Hotel Carlton Capri for €69/double",
-   "link": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-venice-e69-2/",
-   "source": "Fly4Free",
-   "time": "2026-12-23T12:00:57.000Z",
-   "priceEur": 69,
-   "priceOrig": "69 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-kazakhstan-e376/",
-   "title": "Cheap non-stop flights from Prague to Kazakhstan for €376",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-kazakhstan-e376/",
-   "source": "Fly4Free",
-   "time": "2026-12-23T11:00:41.000Z",
-   "priceEur": 376,
-   "priceOrig": "376 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/",
-   "title": "PEAK SEASON Turkish Airlines flights from Germany & Austria to South East Asia from €556",
-   "link": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-austria-to-south-east-asia-e556/",
-   "source": "Fly4Free",
-   "time": "2026-12-23T10:00:12.000Z",
-   "priceEur": 556,
-   "priceOrig": "556 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/",
-   "title": "Wild Kenya awaits! Cheap flights from many European cities to Nairobi from €427. 2-in-1 with Hurghada, Egypt from €446",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kenya-e427/",
-   "source": "Fly4Free",
-   "time": "2026-12-23T09:00:45.000Z",
-   "priceEur": 427,
-   "priceOrig": "427 EUR",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-amsterdam-to-bali-e583/",
-   "title": "Cheap full-service flights from London & Amsterdam to Bali, Indonesia from £463",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-london-amsterdam-to-bali-e583/",
-   "source": "Fly4Free",
-   "time": "2026-12-23T08:02:26.000Z",
-   "priceEur": 553,
-   "priceOrig": "463 GBP",
-   "error": false,
-   "oneway": false,
-   "cabin": "economy"
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-spain-to-usa-e325/",
-   "title": "IBERIA SALE Cheap flights from many Spanish cities to major US destinations from €325",
-   "link": "https://www.fly4free.com/flight-deals/europe/flights-from-spain-to-usa-e325/",
-   "source": "Fly4Free",
-   "time": "2026-12-23T07:00:07.000Z",
-   "priceEur": 325,
-   "priceOrig": "325 EUR",
    "error": false,
    "oneway": false,
    "cabin": "economy"
